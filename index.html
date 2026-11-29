@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ledger — Islamic Knowledge Library · v3.1.0</title>
+<title>Ledger v3.2.0 · built 25 Nov 2026, 19:15 (Riyadh time)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -397,6 +397,70 @@ textarea{unicode-bidi:plaintext;text-align:start}
  .tabbar .tab-main{background:var(--sun);color:#3a2a00;transform:translateY(-10px);box-shadow:0 4px 0 #c88f1c;border-radius:20px;flex:1.1}
  .tabbar .tab-main.active{background:var(--sun);color:#3a2a00}
 }
+
+/* ===== LEDGER 3.2 ===== */
+.ver-line{font-size:10px;letter-spacing:.4px;color:#c4d3c6;padding:2px 10px 6px;opacity:.9}
+.wrap .ver-line{color:#9aa49a}
+.streak-chip{margin-left:auto;border:0;border-radius:99px;padding:8px 14px;background:rgba(255,255,255,.2);color:#fff;font:inherit;font-weight:800;cursor:pointer;min-height:40px}
+.streak-chip.done{background:var(--sun);color:#3a2a00}
+.streak-chip b{font-size:16px}
+@media(max-width:900px){.topbar{gap:8px}.streak-chip{padding:6px 12px}}
+#toast{position:fixed;left:50%;bottom:104px;transform:translate(-50%,20px);background:#143f2e;color:#fff;padding:12px 18px;border-radius:16px;font-weight:800;opacity:0;pointer-events:none;transition:.25s;z-index:200}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+button.home-stat,button.stat-box,button.streak-card,button.quick-link,.btn-line,.ns-box,.nb-stat{font:inherit;color:inherit;text-align:start;cursor:pointer}
+button.home-stat{width:100%}
+button.home-stat:active,button.stat-box:active,.ns-box:active,.streak-card:active{transform:translateY(3px)}
+button.stat-box .sub{font-size:10.5px;color:var(--ink-faint);margin-top:3px}
+.stat-grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.btn-line{width:100%;background:none;border:0;border-bottom:1px solid #eee8da}
+.nb-stat{width:100%;border:2px solid #efe8d6;margin-bottom:6px}
+.backup-banner{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fff3d6;border:2px solid #f0d58c;border-radius:18px;padding:12px 16px;font-weight:700;color:#6b4a00}
+.streak-card{display:flex;align-items:center;gap:14px;width:100%;background:#fff;border:2px solid #efe8d6;border-radius:22px;padding:14px 18px;box-shadow:var(--sh);flex-wrap:wrap}
+.streak-card.done{border-color:var(--sun);background:#fffaf0}
+.sc-flame{font-size:30px}.sc-text{display:flex;flex-direction:column;flex:1;min-width:140px}.sc-text b{font-size:18px}.sc-text small{color:var(--ink-faint)}
+.study-progress.mini{width:100%;height:10px;display:block}
+.chip-link{cursor:pointer}.chip-link:hover{filter:brightness(1.1);text-decoration:underline}
+.ns-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.ns-box{display:flex;flex-direction:column;gap:2px;background:#fff;border:2px solid #efe8d6;border-radius:18px;padding:14px;box-shadow:var(--sh)}
+.ns-box b{font-size:24px;color:var(--g1)}.ns-box span{font-size:12px;color:var(--ink-dim)}
+.ns-box:disabled{opacity:.5}
+/* study */
+.study-top{background:#fff;border:2px solid #efe8d6;border-radius:22px;padding:14px 16px;box-shadow:var(--sh)}
+.sg-head{display:flex;justify-content:space-between;font-weight:800;margin-bottom:8px}
+.sg-foot{font-size:12px;color:var(--ink-dim);margin-top:8px}
+.study-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.study-tools .grow{flex:1}
+.study-pagehead{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:3px 10px;border-radius:99px;background:#eee8d9;margin-left:4px}
+.tag.ok{background:#dff3e6;color:#1b7a50}.tag.r1{background:#dff3e6}.tag.r2{background:#dce9fb}.tag.r3{background:#e8dcf5}.tag.r4{background:#fff0c9}.tag.r5{background:#fde0db}
+.study-doc{padding:16px 14px!important}
+.study-bar{position:sticky;bottom:96px;display:flex;gap:10px;padding:10px;background:rgba(251,247,236,.95);backdrop-filter:blur(8px);border-radius:22px;box-shadow:0 -6px 20px rgba(23,75,53,.1);z-index:20}
+.study-bar .stbig{flex:1;min-height:56px;font-size:16px}
+@media(min-width:901px){.study-bar{bottom:12px}}
+.study-card.celebrate{text-align:center;align-items:center;gap:12px}
+.big-emoji{font-size:56px}
+.mb-para[data-round="1"]{background:rgba(47,158,107,.15);box-shadow:inset -4px 0 0 #2f9e6b}
+.mb-para[data-round="2"]{background:rgba(79,143,224,.16);box-shadow:inset -4px 0 0 #4f8fe0}
+.mb-para[data-round="3"]{background:rgba(150,110,200,.17);box-shadow:inset -4px 0 0 #9566c8}
+.mb-para[data-round="4"]{background:rgba(246,185,59,.22);box-shadow:inset -4px 0 0 #f6b93b}
+.mb-para[data-round="5"]{background:rgba(239,111,94,.15);box-shadow:inset -4px 0 0 #ef6f5e}
+.mb-para[data-round]{border-radius:10px}
+/* stats */
+.streak-hero{display:flex;align-items:center;gap:16px;background:linear-gradient(135deg,#1b5e43,#2f9e6b);color:#fff;border-radius:28px;padding:22px;box-shadow:0 8px 0 #14543a}
+.sh-flame{font-size:54px}.sh-main{display:flex;flex-direction:column;flex:1}.sh-main b{font-size:48px;line-height:1}.sh-main span{opacity:.85}
+.sh-side{font-size:13px;display:flex;flex-direction:column;gap:4px;text-align:end}
+.wk-strip{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.wk{border:2px solid #efe8d6;background:#fff;border-radius:16px;padding:8px 0;display:flex;flex-direction:column;align-items:center;font:inherit;cursor:pointer}
+.wk small{font-size:10px;color:var(--ink-faint)}.wk span{font-size:20px}
+.wk.q{background:#fff3d6;border-color:var(--sun)}.wk.t{box-shadow:0 0 0 3px rgba(47,158,107,.35)}
+.heat{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.hm{aspect-ratio:1;border-radius:8px;border:0;background:#eee8d9;cursor:pointer}
+.hm.l1{background:#bfe6cf}.hm.l2{background:#78c99c}.hm.l3{background:#1f8a5b}
+.act-row{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid #eee8da}
+.act-day{border:0;background:none;font:inherit;font-weight:800;min-width:88px;text-align:start;cursor:pointer;color:var(--g1)}
+.act-chips{display:flex;gap:6px;flex-wrap:wrap}
+.act-chip{border:2px solid #e6dfcc;background:#fff;border-radius:99px;padding:5px 12px;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
+.act-chip.on{background:var(--mint);border-color:var(--g2)}
+.c-read{background:#dff3e6}.c-added{background:#dce9fb}.c-edited{background:#fff0c9}.c-deleted{background:#fde0db}.c-sorted{background:#e8dcf5}.c-cards{background:#ffe7c7}
 </style>
 </head>
 <body>
@@ -405,9 +469,12 @@ textarea{unicode-bidi:plaintext;text-align:start}
   <aside class="sidebar" id="sidebar">
     <div class="brand"><span class="mark">§</span><h1>Ledger</h1><button id="sidebarCloseBtn" class="menu-btn" style="margin-left:auto;">✕</button></div>
 
+    <div class="ver-line" id="verLine"></div>
     <div class="nav-item" data-nav="home">⌂ Home</div>
     <div class="nav-item" data-nav="masterbook">📘 Master Book</div>
     <div class="nav-item" data-nav="study">📖 Daily Study</div>
+    <div class="nav-item" data-nav="stats">📊 Stats &amp; Streak</div>
+    <div class="nav-item" data-nav="stack">🃏 Flashcard Stack <span class="badge" id="stackBadge">0</span></div>
     <div class="nav-item" data-nav="import">＋ Add Benefits</div>
     <div class="nav-item" data-nav="all">📚 All Benefits</div>
     <details class="nav-group"><summary>MORE TOOLS</summary>
@@ -442,10 +509,11 @@ textarea{unicode-bidi:plaintext;text-align:start}
         <button class="menu-btn" id="menuBtn">☰</button>
         <div><div class="ctx-title" id="ctxTitle">Home</div><div class="ctx-sub" id="ctxSub"></div></div>
       </div>
+      <button class="streak-chip" id="streakChip" title="Your streak">🔥 <b id="streakNum">0</b></button>
       <div class="topbar-right" id="topbarActions"></div>
     </div>
     <div class="wrap" id="viewRoot"></div>
-    <footer>LEDGER · VERSION 3.1.0 · YOUR KNOWLEDGE LIBRARY</footer>
+    <footer>LEDGER · VERSION 3.2.0 · BUILT 25 NOV 2026, 19:15 (RIYADH TIME)</footer>
   </div>
 </div>
 
@@ -543,20 +611,38 @@ textarea{unicode-bidi:plaintext;text-align:start}
   </div>
 </div>
 
+<div class="modal-overlay" id="modalJump">
+  <div class="modal">
+    <h3>Go to another page <button data-close>✕</button></h3>
+    <div class="modal-body">
+      <div class="hint" id="jumpInfo"></div>
+      <div class="hint">Jumping never affects your streak — only pages you finish count. Benefits you skip stay unread and come back later this round.</div>
+      <div class="mini-row"><span class="grow">Master Book page</span><input type="text" id="jumpPageNo" inputmode="numeric" style="width:70px;text-align:center" placeholder="#"><button class="btn btn-primary btn-sm" id="jumpPageBtn">Go</button></div>
+      <div class="field"><label>Or start from a heading</label><select id="jumpHeading"></select></div>
+      <button class="btn btn-primary" id="jumpHeadBtn">Start from this heading</button>
+      <button class="btn btn-ghost" id="jumpFirstUnread">⏭ First unread of this round</button>
+      <button class="btn btn-ghost" id="jumpBookStart">⏮ Start of the book</button>
+    </div>
+    <div class="modal-actions"><button class="btn btn-ghost" data-close>Close</button></div>
+  </div>
+</div>
 <nav class="tabbar" id="tabbar">
   <button data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></button>
   <button data-tab="masterbook"><svg viewBox="0 0 24 24"><path d="M4 4h7a3 3 0 0 1 1 .2V20a3 3 0 0 0-1-.2H4zM20 4h-7a3 3 0 0 0-1 .2V20a3 3 0 0 1 1-.2h7z"/></svg><span>Book</span></button>
   <button data-tab="study" class="tab-main"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.1 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><span>Study</span></button>
-  <button data-tab="import"><svg viewBox="0 0 24 24"><path d="M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7z"/></svg><span>Add</span></button>
+  <button data-tab="stats"><svg viewBox="0 0 24 24"><path d="M4 20V10h4v10zM10 20V4h4v16zM16 20v-7h4v7z"/></svg><span>Stats</span></button>
   <button data-tab="menu"><svg viewBox="0 0 24 24"><path d="M4 6h16v2H4zM4 11h16v2H4zM4 16h16v2H4z"/></svg><span>More</span></button>
 </nav>
 <script>
 (function(){
 "use strict";
+const APP_VERSION="3.2.0", BUILD_LABEL="25 Nov 2026, 19:15 (Riyadh time)", APP_VERSION_TEXT="Ledger v3.2.0 · built 25 Nov 2026, 19:15 (Riyadh time)";
+function viewAttr(o){ return "data-view='"+JSON.stringify(o).replace(/'/g,"&#39;")+"'"; }
+function showToast(msg){ let t=document.getElementById("toast"); if(!t){ t=document.createElement("div"); t.id="toast"; document.body.appendChild(t); } t.textContent=msg; t.className="show"; clearTimeout(showToast._t); showToast._t=setTimeout(()=>{ t.className=""; },2200); }
 
 /* ===================== IndexedDB ===================== */
 /* IMPORTANT: this name must stay stable across every future edit/deploy — never rename it again. */
-const DB_NAME="LedgerBenefitsDB", DB_VERSION=3;
+const DB_NAME="LedgerBenefitsDB", DB_VERSION=4;
 let db;
 function idbOpen(){
   return new Promise((resolve,reject)=>{
@@ -568,12 +654,14 @@ function idbOpen(){
       if(!d.objectStoreNames.contains('snapshots')) d.createObjectStore('snapshots',{keyPath:'id'});
       if(!d.objectStoreNames.contains('snapshotData')) d.createObjectStore('snapshotData',{keyPath:'id'});
       if(!d.objectStoreNames.contains('changeLog')) d.createObjectStore('changeLog',{keyPath:'id'});
+      if(!d.objectStoreNames.contains('studyLog')) d.createObjectStore('studyLog',{keyPath:'id'});
       if(!d.objectStoreNames.contains('placements')){
         const s=d.createObjectStore('placements',{keyPath:'id'});
         s.createIndex('benefitId','benefitId');
         s.createIndex('notebookId','notebookId');
       }
     };
+    req.onblocked=()=>alert("Ledger needs to update its database. Please close any other open Ledger tabs, then reload this page.");
     req.onsuccess=(e)=>resolve(e.target.result);
     req.onerror=(e)=>reject(e);
   });
@@ -589,7 +677,7 @@ function changeDescription(store,before,after){
   if(store==='benefits'){
     if(!before) return 'Added benefit: '+String(item.text||'').slice(0,90);
     if(!after) return 'Permanently deleted benefit: '+String(item.text||'').slice(0,90);
-    const fields=[['text','Edited benefit text'],['favorite','Changed favourite status'],['trashed','Changed benefit trash status'],['notes','Changed benefit notes'],['questions','Changed benefit questions'],['highlights','Changed text highlights'],['skippedScopes','Changed skipped status'],['isQuestion','Changed benefit type'],['isFlashcard','Changed flashcard status']];
+    const fields=[['text','Edited benefit text'],['favorite','Changed favourite status'],['trashed','Changed benefit trash status'],['notes','Changed benefit notes'],['questions','Changed benefit questions'],['highlights','Changed text highlights'],['skippedScopes','Changed skipped status'],['isQuestion','Changed benefit type'],['isFlashcard','Changed flashcard status'],['flashStack','Changed flashcard stack']];
     for(const [key,label] of fields) if(JSON.stringify(before[key])!==JSON.stringify(after[key])) return label+': '+String(after.text||before.text||'').slice(0,75);
     return 'Updated benefit: '+String(item.text||'').slice(0,90);
   }
@@ -847,45 +935,6 @@ async function restoreChange(entryId){
   benefits=await idbGetAll('benefits'); notebooks=await idbGetAll('notebooks'); placements=await idbGetAll('placements');
   rebuildIndexes(); renderSidebar(); renderView();
 }
-async function renderHistoryView(root,actions){
-  document.getElementById('ctxTitle').textContent='History';
-  document.getElementById('ctxSub').textContent='Every recorded database change';
-  actions.innerHTML='<button class="btn btn-primary btn-sm" id="historySnapshotBtn">＋ Save restore point</button>';
-  root.innerHTML='<div class="hint" style="margin-bottom:10px;">Each entry records the exact item state before and after a change. Restore reverses that individual change. Older automatic restore points remain below. History entries are not automatically deleted.</div><div id="changeHistoryList" style="display:flex;flex-direction:column;gap:7px;"></div><h3 style="margin:24px 0 10px;">Older restore points</h3><div id="legacyHistoryList" style="display:flex;flex-direction:column;gap:7px;"></div>';
-  document.getElementById('historySnapshotBtn').onclick=async()=>{
-    const label=prompt('Name this restore point:','Manual restore point');
-    if(label===null) return;
-    await snapshotNow(label.trim()||'Manual restore point',true); renderHistoryView(root,actions);
-  };
-  const changes=(await idbGetAll('changeLog')).sort((a,b)=>b.createdAt-a.createdAt);
-  const list=document.getElementById('changeHistoryList');
-  if(!changes.length) list.innerHTML='<div class="hint">No individual changes have been recorded yet. Changes made from this version onward will appear here.</div>';
-  for(const entry of changes.slice(0,150)){
-    const row=document.createElement('div'); row.className='mini-row'; row.style.alignItems='flex-start';
-    const info=document.createElement('div'); info.className='grow';
-    const title=document.createElement('div'); title.textContent=entry.description;
-    const meta=document.createElement('div'); meta.className='hint'; meta.dir='ltr'; meta.style.textAlign='left'; meta.textContent=new Date(entry.createdAt).toLocaleString('en-GB',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true})+' · '+entry.store;
-    info.append(title,meta);
-    const btn=document.createElement('button'); btn.className='btn btn-ghost btn-sm'; btn.textContent='Restore';
-    btn.onclick=async()=>{
-      if(!confirm('Reverse this specific change? A new history entry will be created so this restoration can itself be reversed.')) return;
-      await restoreChange(entry.id); renderHistoryView(root,actions);
-    };
-    row.append(info,btn); list.appendChild(row);
-  }
-  const legacy=document.getElementById('legacyHistoryList');
-  const metas=(await idbGetAll('snapshots')).sort((a,b)=>b.createdAt-a.createdAt);
-  if(!metas.length) legacy.innerHTML='<div class="hint">No older restore points.</div>';
-  for(const m of metas){
-    const row=document.createElement('div'); row.className='mini-row';
-    const info=document.createElement('span'); info.className='grow';
-    info.dir='ltr'; info.textContent=(m.pinned?'📌 ':'')+m.label+' · '+new Date(m.createdAt).toLocaleString('en-GB',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true});
-    const btn=document.createElement('button'); btn.className='btn btn-ghost btn-sm'; btn.textContent='Restore';
-    btn.onclick=async()=>{ if(confirm('Restore this complete saved version? Your current state will first be saved.')) await restoreSnapshot(m.id); };
-    row.append(info,btn); legacy.appendChild(row);
-  }
-}
-
 /* ===================== Duplicate cleanup + "send everything waiting to أخرى" ===================== */
 function normKey(s){ return normalizeSimple(s||'').replace(/\s+/g,' ').trim(); }
 async function mergeDuplicates(){
@@ -1060,6 +1109,9 @@ async function boot(){
   }
 
   await initHistory();
+  await loadStudy();
+  document.title='Ledger v'+APP_VERSION+' · built '+BUILD_LABEL;
+  const _vl=document.getElementById('verLine'); if(_vl) _vl.textContent=APP_VERSION_TEXT;
   await snapshotNow('Session start');
   changeTrackingEnabled = true;
   const savedTheme = 'light';
@@ -1433,41 +1485,13 @@ function renderSidebar(){
   rebuildIndexes();
   document.querySelectorAll('.nav-item').forEach(el=>{
     const nav = el.dataset.nav;
-    el.classList.toggle('active',
-      (nav==='home'&&view.type==='home')||
-      (nav==='import'&&view.type==='import')||
-      (nav==='triage'&&view.type==='triage')||
-      (nav==='masterbook'&&view.type==='masterbook')||
-      (nav==='study'&&view.type==='study')||
-      (nav==='importCards'&&view.type==='importCards')||
-      (nav==='triageCards'&&view.type==='triageCards')||
-      (nav==='all'&&view.type==='all')||
-      (nav==='questions'&&view.type==='questions')||
-      (nav==='needsSorting'&&view.type==='needsSorting')||
-      (nav==='skipped'&&view.type==='skipped')||
-      (nav==='trash'&&view.type==='trash')||
-      (nav==='history'&&view.type==='history')
-    );
-    el.onclick = ()=>{
-      if(nav==='home') switchView({type:'home'});
-      else if(nav==='import') switchView({type:'import'});
-      else if(nav==='triage') switchView({type:'triage'});
-      else if(nav==='masterbook') switchView({type:'masterbook'});
-      else if(nav==='study') switchView({type:'study'});
-      else if(nav==='importCards') switchView({type:'importCards'});
-      else if(nav==='triageCards') switchView({type:'triageCards'});
-      else if(nav==='all') switchView({type:'all'});
-      else if(nav==='questions') switchView({type:'questions'});
-      else if(nav==='needsSorting') switchView({type:'needsSorting'});
-      else if(nav==='skipped') switchView({type:'skipped'});
-      else if(nav==='trash') switchView({type:'trash'});
-      else if(nav==='history') switchView({type:'history'});
-    };
+    el.classList.toggle('active', nav===view.type);
+    el.onclick = ()=>switchView({type:nav});
   });
   document.getElementById('pendingBadge').textContent = pendingForTopLevelTriage().length;
   document.getElementById('pendingCardsBadge').textContent = pendingFlashcards().length;
   document.getElementById('skippedBadge').textContent = allSkippedBenefits().length;
-  document.getElementById('needsSortingBadge').textContent = allPendingForHeadingsEverywhere().length;
+  const _L=libraryStats(); document.getElementById('needsSortingBadge').textContent = _L.needsSorting; document.getElementById('stackBadge').textContent = _L.stack;
   document.getElementById('questionsBadge').textContent = benefits.filter(b=>!b.trashed && b.isQuestion).length;
 
   const wrap = document.getElementById('nbList');
@@ -1562,57 +1586,40 @@ function hardRefresh(){
   renderSidebar(); renderView();
 }
 
-/* ===================== HOME DASHBOARD ===================== */
+/* ===================== HOME ===================== */
 function renderHomeView(root, actions){
-  const active=benefits.filter(b=>!b.trashed);
-  const placed=placements.filter(p=>{const b=benefitById(p.benefitId);return b&&!b.trashed;});
+  const L=libraryStats(), active=benefits.filter(b=>!b.trashed);
   const favCount=active.filter(b=>b.favorite).length;
-  const nsNb=notebooks.find(n=>!n.parentId&&n.name===NEEDS_SORTING_NAME);
-  const pending=active.filter(b=>placementsForBenefit(b.id).length===0&&!b.isFlashcard).length+allPendingForHeadingsEverywhere().length+(nsNb?placementsForNotebook(nsNb.id).length:0);
   const recent=[...active].sort((a,b)=>(b.updatedAt||b.createdAt||0)-(a.updatedAt||a.createdAt||0)).slice(0,4);
+  const info=computeStreakInfo(), td=studyDays.get(studyDay(Date.now())), goal=(td&&td.goal)||studyState.goal||5, done=td?dayPages(td):0;
+  const lb=studyState.lastBackupAt, bdays=lb?Math.floor((Date.now()-lb)/864e5):null;
+  const banner=(!lb||bdays>=7)?'<div class="backup-banner"><span>⚠️ '+(lb?'Your last backup was '+bdays+' days ago.':'You have not saved a backup yet.')+' Your library lives only in this browser.</span><button class="btn btn-primary btn-sm" data-backup="1">Save backup now</button></div>':'';
   document.getElementById('ctxTitle').textContent='Home';
   document.getElementById('ctxSub').textContent='Your Islamic knowledge library';
-  root.innerHTML=`
-    <section class="home-hero">
-      <div class="home-hero-copy">
-        <div class="eyebrow">YOUR KNOWLEDGE LIBRARY</div>
-        <h1>Learn. Organise. Benefit.</h1>
-        <p>Your personal library of Islamic knowledge, ready for reading, revision and discovery.</p>
-        <button class="btn btn-primary home-cta" id="homeStartStudy">Start Daily Study <span>→</span></button>
-      </div>
-      <div class="home-hero-art" aria-hidden="true"><div class="arch arch-one"></div><div class="arch arch-two"></div><div class="arch-sun"></div><div class="arch-moon">✦</div></div>
-    </section>
-    <section class="home-stat-grid">
-      <div class="home-stat"><span class="home-stat-icon">▤</span><div><small>Total Benefits</small><strong>${active.length.toLocaleString()}</strong></div></div>
-      <div class="home-stat"><span class="home-stat-icon">⌘</span><div><small>Categories</small><strong>${notebooks.length.toLocaleString()}</strong></div></div>
-      <div class="home-stat"><span class="home-stat-icon">★</span><div><small>Favourites</small><strong>${favCount.toLocaleString()}</strong></div></div>
-      <div class="home-stat"><span class="home-stat-icon">!</span><div><small>Needs Sorting</small><strong>${pending.toLocaleString()}</strong></div></div>
-    </section>
-    <section class="home-content-grid">
-      <div class="home-panel">
-        <div class="home-panel-head"><div><div class="eyebrow">PICK UP WHERE YOU LEFT OFF</div><h2>Quick Access</h2></div></div>
-        <button class="quick-link" data-home-nav="masterbook"><span>▤</span><div><b>Master Book</b><small>Read your organised collection</small></div><i>→</i></button>
-        <button class="quick-link" data-home-nav="study"><span>◷</span><div><b>Daily Study</b><small>Continue your revision session</small></div><i>→</i></button>
-        <button class="quick-link" data-home-nav="all"><span>▦</span><div><b>All Benefits</b><small>Browse and manage every entry</small></div><i>→</i></button>
-        <button class="quick-link" data-home-nav="import"><span>＋</span><div><b>Add Benefits</b><small>Bring new knowledge into Ledger</small></div><i>→</i></button>
-      </div>
-      <div class="home-panel">
-        <div class="home-panel-head"><div><div class="eyebrow">LIBRARY OVERVIEW</div><h2>Collection health</h2></div>${pending===0?'<span class="health-check">✓</span>':''}</div>
-        <div class="health-line"><span>Benefit placements</span><b>${placed.length.toLocaleString()}</b></div>
-        <div class="health-line"><span>Categories</span><b>${notebooks.length.toLocaleString()}</b></div>
-        <div class="health-line"><span>Uncategorised benefits</span><b>${pending.toLocaleString()}</b></div>
-        <div class="health-foot">Your original library data remains stored in this browser.</div>
-        <button class="btn btn-outline" id="homeDashboard">Open full dashboard →</button>
-      </div>
-    </section>
-    <section class="home-panel home-recent">
-      <div class="home-panel-head"><div><div class="eyebrow">RECENTLY UPDATED</div><h2>Recent benefits</h2></div><button class="text-link" id="homeAllBenefits">View all →</button></div>
-      ${recent.length?recent.map((b,i)=>`<div class="recent-benefit"><span class="recent-number">${String(i+1).padStart(2,'0')}</span><div class="recent-copy">${escapeHtml((b.text||'').slice(0,180))}${(b.text||'').length>180?'…':''}</div><span class="recent-arrow">↗</span></div>`).join(''):'<div class="empty-state">Your benefits will appear here once you add them.</div>'}
-    </section>`;
-  document.getElementById('homeStartStudy').onclick=()=>switchView({type:'study'});
- root.querySelectorAll('[data-home-nav]').forEach(el=>el.onclick=()=>switchView({type:el.dataset.homeNav}));
-  document.getElementById('homeAllBenefits').onclick=()=>switchView({type:'all'});
+  const sv=(o)=>viewAttr(o);
+  root.innerHTML=banner+
+    '<section class="home-hero"><div class="home-hero-copy"><div class="eyebrow">YOUR KNOWLEDGE LIBRARY</div><h1>Learn. Organise. Benefit.</h1><p>Read five pages a day, keep your streak alive, and watch the Master Book turn green.</p><button class="btn btn-primary home-cta" '+sv({type:'study'})+'>Start Daily Study <span>→</span></button></div><div class="home-hero-art" aria-hidden="true"><div class="arch arch-one"></div><div class="arch arch-two"></div><div class="arch-sun"></div><div class="arch-moon">✦</div></div></section>'+
+    '<button class="streak-card'+(info.todayDone?' done':'')+'" '+sv({type:'stats'})+'><span class="sc-flame">🔥</span><span class="sc-text"><b>'+info.current+'-day streak</b><small>Best '+info.best+' · Today '+done+'/'+goal+' pages</small></span><span class="study-progress mini"><span style="width:'+Math.min(100,Math.round(done/goal*100))+'%"></span></span></button>'+
+    '<section class="home-stat-grid">'+
+      '<button class="home-stat" '+sv({type:'all'})+'><span class="home-stat-icon">▤</span><div><small>Total Benefits</small><strong>'+L.total.toLocaleString()+'</strong></div></button>'+
+      '<button class="home-stat" '+sv({type:'masterbook'})+'><span class="home-stat-icon">⌘</span><div><small>Categories</small><strong>'+L.categories.toLocaleString()+'</strong></div></button>'+
+      '<button class="home-stat" '+sv({type:'all',fav:true})+'><span class="home-stat-icon">★</span><div><small>Favourites</small><strong>'+favCount.toLocaleString()+'</strong></div></button>'+
+      '<button class="home-stat" '+sv({type:'needsSorting'})+'><span class="home-stat-icon">!</span><div><small>Needs Sorting</small><strong>'+L.needsSorting.toLocaleString()+'</strong></div></button>'+
+    '</section>'+
+    '<section class="home-content-grid"><div class="home-panel"><div class="home-panel-head"><div><div class="eyebrow">JUMP IN</div><h2>Quick Access</h2></div></div>'+
+      [['masterbook','▤','Master Book','Read your organised collection'],['study','◷','Daily Study','Continue your pages for today'],['stats','▦','Stats & Streak','Your days, pages and activity'],['stack','🃏','Flashcard Stack','Benefits waiting to become cards'],['import','＋','Add Benefits','Bring new knowledge into Ledger']].map(a=>'<button class="quick-link" '+sv({type:a[0]})+'><span>'+a[1]+'</span><div><b>'+a[2]+'</b><small>'+a[3]+'</small></div><i>→</i></button>').join('')+'</div>'+
+      '<div class="home-panel"><div class="home-panel-head"><div><div class="eyebrow">LIBRARY OVERVIEW</div><h2>Your numbers</h2></div></div>'+
+        '<button class="health-line btn-line" '+sv({type:'masterbook'})+'><span>In the Master Book (unique)</span><b>'+L.inBook.toLocaleString()+'</b></button>'+
+        '<button class="health-line btn-line" '+sv({type:'needsSorting'})+'><span>Not yet in a specific heading</span><b>'+L.needsSorting.toLocaleString()+'</b></button>'+
+        '<div class="health-line"><span>Filing records (one benefit can sit under several headings)</span><b>'+L.filing.toLocaleString()+'</b></div>'+
+        '<button class="health-line btn-line" '+sv({type:'stack'})+'><span>Flashcard stack</span><b>'+L.stack+'</b></button>'+
+        '<div class="health-line"><span>Last backup</span><b>'+(lb?(bdays===0?'today':bdays+' day(s) ago'):'never')+'</b></div>'+
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn btn-outline" id="homeDashboard">Full dashboard →</button><button class="btn btn-outline" data-backup="1">Save backup</button></div></div></section>'+
+    '<section class="home-panel home-recent"><div class="home-panel-head"><div><div class="eyebrow">RECENTLY UPDATED</div><h2>Recent benefits</h2></div><button class="text-link" '+sv({type:'all'})+'>View all →</button></div>'+
+      (recent.length?recent.map((b,i)=>'<div class="recent-benefit"><span class="recent-number">'+String(i+1).padStart(2,'0')+'</span><div class="recent-copy">'+escapeHtml((b.text||'').slice(0,180))+((b.text||'').length>180?'…':'')+'</div></div>').join(''):'<div class="empty-state">Your benefits will appear here once you add them.</div>')+'</section>'+
+    '<div class="ver-line" style="text-align:center">'+APP_VERSION_TEXT+'</div>';
   document.getElementById('homeDashboard').onclick=()=>document.getElementById('statsBtn').click();
+  root.querySelectorAll('[data-backup]').forEach(b=>b.onclick=async()=>{ await exportBackup(); renderView(); });
 }
 
 function renderView(){
@@ -1636,6 +1643,9 @@ function renderView(){
   else if(view.type==='skipped') renderGlobalSkippedView(root, actions);
   else if(view.type==='trash') renderTrashView(root, actions);
   else if(view.type==='history') renderHistoryView(root, actions);
+  else if(view.type==='stats') renderStatsView(root, actions);
+  else if(view.type==='stack') renderStackView(root, actions);
+  else if(view.type==='list') renderListView(root, actions);
   updateTabbar();
   window.scrollTo(0, scrollY);
 }
@@ -1947,7 +1957,7 @@ function renderPositionRangeBar(container, items, opts){
     if(slice.length===0){ alert("No rows found in that range."); return; }
     if(!confirm(`Trash ${slice.length} benefit(s)? Recoverable from Trash until emptied.`)) return;
     for(const b of slice){ b.trashed=true; await idbPut('benefits', b); }
-        pushUndo(`trashed ${slice.length} benefit(s)`, async ()=>{ for(const b of slice){ b.trashed=false; await idbPut('benefits', b); } });
+    pushUndo(`trashed ${slice.length} benefit(s)`, async ()=>{ for(const b of slice){ b.trashed=false; await idbPut('benefits', b); } });
     opts.afterAction();
   });
   bar.appendChild(delBtn);
@@ -2490,7 +2500,7 @@ function renderPlacementRow(p, childIds, children){
   const bodyHtml = renderTextWithHighlights(b.text, b.highlights);
   const questionBadge = b.isQuestion ? `<span class="chip" style="background:var(--purple);">❓ Question</span> ` : '';
   el.innerHTML = `<div class="placement-num">#${p.number}</div>
-    <div class="placement-body" data-role="body">${questionBadge}<span data-role="ptext">${bodyHtml}</span>${organisedIn.length?`<div>${organisedIn.map(c=>`<span class="organised-chip">↳ ${escapeHtml(c.name)}</span>`).join(' ')}</div>`:''}<div data-role="notesq">${notesQuestionsHtml(b)}</div></div>
+    <div class="placement-body" data-role="body">${questionBadge}<span data-role="ptext">${bodyHtml}</span>${organisedIn.length?`<div>${organisedIn.map(c=>`<span class="organised-chip chip-link" ${viewAttr({type:'notebook',id:c.id})}>↳ ${escapeHtml(c.name)}</span>`).join(' ')}</div>`:''}<div data-role="notesq">${notesQuestionsHtml(b)}</div></div>
     <div class="placement-actions"></div>`;
   const actions = el.querySelector('.placement-actions');
   actions.appendChild(makeCopyBtn(b.text));
@@ -2544,7 +2554,9 @@ function renderPlacementRow(p, childIds, children){
   const moveBtn=document.createElement('button'); moveBtn.className='icon-btn'; moveBtn.textContent='🔀 move/dup';
   moveBtn.title='Move or duplicate this benefit to any other category';
   moveBtn.addEventListener('click', ()=>openAddHeadingsModal(b.id));
-  actions.appendChild(gotoBtn);
+  const stackBtn2=document.createElement('button'); stackBtn2.className='icon-btn'; stackBtn2.textContent=b.flashStack?'🃏 ✓':'🃏'; stackBtn2.title='Add to / remove from flashcard stack';
+  stackBtn2.addEventListener('click', async ()=>{ await toggleStack(b); renderView(); });
+  actions.appendChild(gotoBtn); actions.appendChild(stackBtn2);
   actions.appendChild(favBtn); actions.appendChild(noteBtn); actions.appendChild(qBtn); actions.appendChild(upBtn); actions.appendChild(downBtn); actions.appendChild(hlBtn);
   if(clearHlBtn) actions.appendChild(clearHlBtn);
   actions.appendChild(editBtn); actions.appendChild(moveBtn); actions.appendChild(removeBtn); actions.appendChild(trashBtn);
@@ -2574,7 +2586,7 @@ function paraHtml(l, editMode, rtl){
   const annotationHtml = b ? notesQuestionsHtml(b) : '';
   const questionBadge = b && b.isQuestion ? `<span class="chip" style="background:var(--purple);">❓ Question</span>` : '';
   const placementRecord = l.placementId ? placements.find(p=>p.id===l.placementId) : null;
-  const readAttr = placementRecord && placementRecord.studyStatus==='old' ? 'true' : 'false';
+  const roundNo = placementRecord && placementRecord.readRound ? ((placementRecord.readRound-1)%5)+1 : 0;
   const numDisplay = rtl ? `${toArabicNumerals(l.number)}#` : `#${l.number}`;
   const editExtras = editMode ? `
         ${l.placementId?`<button data-action="move-p-up" data-placement="${l.placementId}" data-notebook="${l.notebookId}">▲ Move up</button>
@@ -2593,12 +2605,14 @@ function paraHtml(l, editMode, rtl){
         <button data-action="add-note-benefit" data-benefit="${l.benefitId}">📝 Add note</button>
         <button data-action="add-reference" data-benefit="${l.benefitId}">📚 Add source reference</button>
         <button data-action="add-question-benefit" data-benefit="${l.benefitId}">❓ Add question</button>
+        <button data-action="stack-toggle" data-benefit="${l.benefitId}">🃏 ${b&&b.flashStack?'Remove from':'Add to'} flashcard stack</button>
+        ${l.notebookId?`<button ${viewAttr({type:'notebook',id:l.notebookId})}>📂 Show all in this heading</button>`:''}
         <button data-action="hl-select" data-benefit="${l.benefitId}">🖍 Highlight selection</button>
         ${b && b.highlights && b.highlights.length ? `<button data-action="hl-clear" data-benefit="${l.benefitId}">🧹 Clear highlight</button>`:''}
         ${editExtras}
       </span>
     </span>`;
-  return `<p class="mb-para" data-read="${readAttr}" data-benefit-line="${l.benefitId}" data-notebook-line="${l.notebookId||''}" style="${rowStyle}">
+  return `<p class="mb-para" data-round="${roundNo}" data-benefit-line="${l.benefitId}" data-notebook-line="${l.notebookId||''}" style="${rowStyle}">
     <span class="rd-num">${numDisplay}</span>${questionBadge}<span data-role="ptext">${displayHtml}</span>${menu}${annotationHtml}
   </p>`;
 }
@@ -2754,92 +2768,401 @@ function setupChunkCopy(lines){
 }
 document.getElementById('printReadBtn').addEventListener('click', ()=>window.print());
 
-/* ===================== Daily Study: stable daily assignment ===================== */
-const STUDY_SESSION_KEY='ledger_study_session_v2';
-const STUDY_CURSOR_KEY='ledger_study_cursor_v2';
-function currentStudyPlacements(){
-  computeMasterPages();
-  const rows=mbAllLines.filter(l=>l.kind==='para' && l.placementId && benefitById(l.benefitId) && !benefitById(l.benefitId).trashed);
-  return rows.map(l=>({placementId:l.placementId,benefitId:l.benefitId,notebookId:l.notebookId,number:l.number,text:benefitById(l.benefitId).text}));
-}
-function studyTargetCount(rows){
-  const chars=rows.reduce((n,r)=>n+(r.text||'').length,0);
-  const pageCount=Math.max(1,Math.ceil(chars/CHARS_PER_PAGE));
-  return Math.min(rows.length,Math.max(1,Math.ceil(rows.length* Math.min(5/pageCount,1))));
-}
-function createStudySession(){
-  const rows=currentStudyPlacements();
-  if(!rows.length) return {date:new Date().toLocaleDateString('en-CA'),ids:[],index:0,target:0};
-  const date=new Date().toLocaleDateString('en-CA');
-  const target=studyTargetCount(rows);
-  const review=rows.filter(r=>{const p=placements.find(x=>x.id===r.placementId);return p&&p.studyStatus==='new';});
-  const reviewCount=Math.min(review.length,Math.round(target*.2));
-  const shuffled=review.slice().sort((a,b)=>((placements.find(p=>p.id===a.placementId)?.studySeenAt||0)-(placements.find(p=>p.id===b.placementId)?.studySeenAt||0)));
-  const selectedReview=shuffled.slice(0,reviewCount);
-  const excluded=new Set(selectedReview.map(r=>r.placementId));
-  let cursor=parseInt(localStorage.getItem(STUDY_CURSOR_KEY)||'0',10)||0;
-  const sequence=[];
-  for(let i=0;i<rows.length && sequence.length<target-reviewCount;i++){
-    const row=rows[(cursor+i)%rows.length];
-    if(!excluded.has(row.placementId)) sequence.push(row);
+/* ===================== STUDY: pages, rounds, streak (all saved in IndexedDB 'studyLog') ===================== */
+const OTHER_NAME='أخرى';
+let studyState=null, studyDays=new Map(), wakeLock=null, studyCelebrate=false, statsLimit=10, historyLimit=150;
+function idbPutMany(store,items){ return new Promise((res,rej)=>{ const t=db.transaction(store,'readwrite'); const o=t.objectStore(store); items.forEach(i=>o.put(i)); t.oncomplete=()=>res(); t.onerror=()=>rej(t.error); t.onabort=()=>rej(t.error); }); }
+function studyDay(ts){ const d=new Date(ts-3*3600*1000); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function dayNum(s){ const a=s.split('-').map(Number); return Math.round(Date.UTC(a[0],a[1]-1,a[2])/864e5); }
+function numToDay(n){ return new Date(n*864e5).toISOString().slice(0,10); }
+function dayLabel(key){ const t=dayNum(studyDay(Date.now())), n=dayNum(key); if(n===t) return 'Today'; if(n===t-1) return 'Yesterday'; return new Date(n*864e5).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'}); }
+function dayPages(d){ return (d.basePages||0)+(d.pages||[]).filter(p=>p.doneAt).length; }
+function isQualified(d,todayKey){ return dayPages(d)>=(d.goal||5) || (d.reconstructed && d.date!==todayKey && (d.benefitsRead||0)>0); }
+function computeStreakInfo(){
+  const today=studyDay(Date.now()), tn=dayNum(today), q=new Set();
+  for(const d of studyDays.values()) if(isQualified(d,today)) q.add(dayNum(d.date));
+  if(!q.size) return {current:0,best:0,todayDone:false,qualified:q};
+  let run=0,best=0,lastFreeze=-99;
+  for(let n=Math.min(...q);n<tn;n++){
+    if(q.has(n)) run++;
+    else if(run>0 && n-lastFreeze>=7) lastFreeze=n;   // one rest day forgiven per 7 days
+    else run=0;
+    best=Math.max(best,run);
   }
-  const ids=[...sequence,...selectedReview].map(r=>r.placementId);
-  localStorage.setItem(STUDY_CURSOR_KEY,String((cursor+sequence.length)%rows.length));
-  const session={date,ids,index:0,target:ids.length,startedAt:Date.now()};
-  localStorage.setItem(STUDY_SESSION_KEY,JSON.stringify(session));
-  return session;
+  const todayDone=q.has(tn); if(todayDone) run++;
+  best=Math.max(best,run);
+  return {current:run,best,todayDone,qualified:q};
 }
-function getStudySession(){
-  const today=new Date().toLocaleDateString('en-CA');
-  let session=null;
-  try{session=JSON.parse(localStorage.getItem(STUDY_SESSION_KEY)||'null');}catch(e){}
-  const valid=new Set(currentStudyPlacements().map(r=>r.placementId));
-  if(!session||session.date!==today||!Array.isArray(session.ids)) session=createStudySession();
-  else{
-    const gone=session.ids.slice(0,session.index||0).filter(id=>!valid.has(id)).length;
-    session.ids=session.ids.filter(id=>valid.has(id));
-    session.index=Math.max(0,(session.index||0)-gone);
-    session.target=session.ids.length;
-    localStorage.setItem(STUDY_SESSION_KEY,JSON.stringify(session));
+async function saveStudyState(){ await idbPutRaw('studyLog',studyState); }
+async function saveDay(d){ await idbPutRaw('studyLog',d); }
+async function loadStudy(){
+  const rows=await idbGetAll('studyLog');
+  studyState=rows.find(r=>r.id==='state')||{id:'state',round:1,cursor:null,goal:5,migrated:false,lastBackupAt:null,rounds:[]};
+  studyDays=new Map(); rows.filter(r=>r.id!=='state'&&r.date).forEach(r=>studyDays.set(r.date,r));
+  if(!studyState.migrated){
+    /* one-time: turn the old "old/new" marks into Round 1 and rebuild past study days from their timestamps */
+    const bm=new Map(benefits.map(b=>[b.id,b])), byDay=new Map(), changed=[];
+    for(const p of placements){
+      if(p.studyStatus==='old' && !p.readRound){
+        p.readRound=1; p.readAt=p.studySeenAt||0; changed.push(p);
+        if(p.studySeenAt){
+          const k=studyDay(p.studySeenAt), v=byDay.get(k)||{n:0,chars:0};
+          v.n++; v.chars+=((bm.get(p.benefitId)||{}).text||'').length; byDay.set(k,v);
+        }
+      }
+    }
+    if(changed.length) await idbPutMany('placements',changed);
+    for(const [k,v] of byDay){
+      if(studyDays.has(k)) continue;
+      const d={id:'day_'+k,date:k,goal:5,pages:[],view:0,basePages:Math.max(1,Math.round(v.chars/3000)),benefitsRead:v.n,reconstructed:true};
+      studyDays.set(k,d); await saveDay(d);
+    }
+    studyState.migrated=true; await saveStudyState();
   }
-  return session;
 }
-function renderStudyView(root,actions){
+function getToday(){
+  const key=studyDay(Date.now()); let d=studyDays.get(key);
+  if(!d){ d={id:'day_'+key,date:key,goal:studyState.goal||5,pages:[],view:0,benefitsRead:0}; studyDays.set(key,d); }
+  if(d.view==null) d.view=0; if(!d.pages) d.pages=[];
+  return d;
+}
+function placementMap(){ return new Map(placements.map(p=>[p.id,p])); }
+function studyLines(){ computeMasterPages(); return mbAllLines; }
+function isReadThisRound(p){ return !!p && (p.readRound||0)>=studyState.round; }
+function roundProgress(){
+  const lines=studyLines(), pm=placementMap(); let total=0,read=0;
+  for(const l of lines){ if(l.kind==='para'&&l.placementId){ total++; if(isReadThisRound(pm.get(l.placementId))) read++; } }
+  return {total,read};
+}
+function buildPageFrom(lines,startIdx){
+  const ids=[]; let len=0,lastIdx=startIdx;
+  for(let i=startIdx;i<lines.length;i++){
+    const l=lines[i], t=lineToPlainText(l).length;
+    if(l.kind==='para'&&l.placementId){
+      if(ids.length && len+t>CHARS_PER_PAGE*1.15) break;
+      ids.push(l.placementId); lastIdx=i; len+=t;
+      if(len>=CHARS_PER_PAGE) break;
+    } else len+=t;
+  }
+  return {ids,lastIdx};
+}
+function cursorAfter(lines,lastIdx){ for(let i=lastIdx+1;i<lines.length;i++) if(lines[i].kind==='para'&&lines[i].placementId) return lines[i].placementId; return null; }
+function pushPage(day,lines,start,jump){
+  const r=buildPageFrom(lines,start);
+  const page={id:uid('pg'),ids:r.ids,startedAt:Date.now(),doneAt:null,jump:!!jump,round:studyState.round};
+  day.pages.push(page); day.view=day.pages.length-1;
+  studyState.cursor=cursorAfter(lines,r.lastIdx);
+  return page;
+}
+function createNextPage(day){
+  const lines=studyLines(), pm=placementMap(), paraIdx=[];
+  lines.forEach((l,i)=>{ if(l.kind==='para'&&l.placementId) paraIdx.push(i); });
+  if(!paraIdx.length) return 'empty';
+  const unread=paraIdx.filter(i=>!isReadThisRound(pm.get(lines[i].placementId)));
+  if(!unread.length) return 'complete';
+  let start=-1;
+  if(studyState.cursor){ const ci=lines.findIndex(l=>l.placementId===studyState.cursor); if(ci>=0){ const f=unread.find(i=>i>=ci); if(f!==undefined) start=f; } }
+  if(start<0) start=unread[0];
+  return pushPage(day,lines,start,false);
+}
+async function markPage(day,page,ids){
+  const pm=placementMap(), now=Date.now(), upd=[], prev=[];
+  ids.forEach(id=>{ const p=pm.get(id); if(!p) return; prev.push([id,p.readRound||0,p.readAt||0]); p.readRound=studyState.round; p.readAt=now; upd.push(p); });
+  await idbPutMany('placements',upd);
+  page.doneAt=now; page.prev=prev; page.count=upd.length; page.round=studyState.round;
+  day.benefitsRead=(day.benefitsRead||0)+upd.length;
+  await saveDay(day);
+}
+async function unmarkPage(day,page){
+  const pm=placementMap(), upd=[];
+  (page.prev||[]).forEach(a=>{ const p=pm.get(a[0]); if(!p) return; if(a[1]) p.readRound=a[1]; else delete p.readRound; if(a[2]) p.readAt=a[2]; else delete p.readAt; upd.push(p); });
+  if(upd.length) await idbPutMany('placements',upd);
+  day.benefitsRead=Math.max(0,(day.benefitsRead||0)-(page.count||0));
+  page.doneAt=null; page.prev=null; await saveDay(day);
+}
+function masterPageNumber(pid){ for(let i=0;i<mbPages.length;i++) if(mbPages[i].some(l=>l.placementId===pid)) return i+1; return null; }
+async function requestWake(){ try{ if('wakeLock' in navigator && !wakeLock){ wakeLock=await navigator.wakeLock.request('screen'); wakeLock.addEventListener('release',()=>{ wakeLock=null; }); } }catch(e){} }
+function releaseWake(){ try{ if(wakeLock){ wakeLock.release(); wakeLock=null; } }catch(e){} }
+function isUnder(nbId,ancestorId){ let c=nbById(nbId); while(c){ if(c.id===ancestorId) return true; c=c.parentId?nbById(c.parentId):null; } return false; }
+
+async function renderStudyView(root,actions){
   document.getElementById('ctxTitle').textContent='Daily Study';
-  const session=getStudySession();
-  const rows=currentStudyPlacements();
-  const rowById=new Map(rows.map(r=>[r.placementId,r]));
-  session.index=Math.min(session.index||0,session.ids.length);
-  localStorage.setItem(STUDY_SESSION_KEY,JSON.stringify(session));
-  const completed=Math.min(session.index,session.ids.length);
-  document.getElementById('ctxSub').textContent=`${completed} of ${session.target} entries completed today`;
-  actions.innerHTML='<button class="btn btn-ghost btn-sm" id="studyRestart">Restart today</button>';
-  const activeId=session.ids[session.index];
-  const item=activeId?rowById.get(activeId):null;
-  const completedPct=session.target?Math.round(completed/session.target*100):0;
-  root.innerHTML=`<div class="study-progress"><span style="width:${completedPct}%"></span></div>
-    <div class="hint" style="display:flex;justify-content:space-between;gap:10px;"><span>Daily assignment · 80% continuous reading + up to 20% marked for review</span><span>${completed}/${session.target}</span></div>
-    ${item?`<div class="study-card"><div class="hint">${escapeHtml(notebookBreadcrumb(nbById(item.notebookId))||'Master Book')} · #${item.number}</div><div class="study-text">${renderTextWithHighlights(item.text,benefitById(item.benefitId)?.highlights||[])}</div>${notesQuestionsHtml(benefitById(item.benefitId)||{})}</div>
-      <div class="study-actions"><button class="btn btn-primary" id="studyOld">Old · I know it</button><button class="btn btn-ghost" id="studyNew">New · Review again</button><button class="btn btn-ghost" id="studyEdit">Edit</button><button class="btn btn-danger" id="studyDelete">Delete</button></div>
-      <div class="hint">Old marks this placement as read. New puts it into the review pool for future daily assignments. If a benefit appears under two headings, each placement is tracked separately.</div>`
-      :`<div class="study-card"><div style="font-size:24px;text-align:center;">${session.target?'🎉':'📖'}</div><h2 style="text-align:center;">${session.target?'You have completed today’s assignment.':'Your Master Book is empty.'}</h2><p class="hint" style="text-align:center;">${session.target?'Your progress is saved. You can stop here or restart today’s assignment.':'Add some benefits to begin studying.'}</p></div>`}`;
-  const advance=async status=>{
-    if(!item)return;
-    const p=placements.find(x=>x.id===item.placementId);
-    if(p){p.studyStatus=status;p.studySeenAt=Date.now();await idbPut('placements',p);}
-    session.index++;localStorage.setItem(STUDY_SESSION_KEY,JSON.stringify(session));renderStudyView(root,actions);
+  const day=getToday(), goal=day.goal||studyState.goal||5, done=dayPages(day);
+  const info=computeStreakInfo(), rp=roundProgress();
+  document.getElementById('ctxSub').textContent='Round '+studyState.round+' · '+rp.read+' of '+rp.total+' benefits read';
+  requestWake();
+  const left=Math.max(0,goal-done), pct=Math.min(100,Math.round(done/goal*100));
+  const top='<div class="study-top"><div class="sg-head"><b>Today</b><span>'+done+' / '+goal+' pages</span></div><div class="study-progress"><span style="width:'+pct+'%"></span></div><div class="sg-foot">'+(left===0?'🎉 Daily goal complete':left+' page'+(left===1?'':'s')+' left today')+' · 🔥 '+info.current+'-day streak</div></div>';
+  if(studyCelebrate){
+    studyCelebrate=false;
+    root.innerHTML=top+'<div class="study-card celebrate"><div class="big-emoji">🎉</div><h2>Daily goal complete!</h2><p>🔥 '+info.current+'-day streak. Come back tomorrow to keep it alive.</p><div class="row-actions" style="justify-content:center"><button class="btn btn-primary" id="stGoOn">Keep studying</button><button class="btn btn-ghost" data-view=\'{"type":"stats"}\'>See my stats</button></div></div>';
+    document.getElementById('stGoOn').onclick=()=>renderView();
+    return;
+  }
+  let status=null;
+  if(!day.pages.length || day.view>=day.pages.length){
+    const r=createNextPage(day);
+    if(typeof r==='string') status=r; else { await saveDay(day); await saveStudyState(); }
+  }
+  if(view.type!=='study') return;
+  const toolbar='<div class="study-tools"><button class="btn btn-ghost btn-sm" id="stJump">↪ Go to another page</button><span class="grow"></span><button class="btn btn-ghost btn-sm" id="stFsDown">A−</button><button class="btn btn-ghost btn-sm" id="stFsUp">A+</button><select id="stGoal" title="Daily goal">'+[3,5,7,10].map(n=>'<option value="'+n+'"'+(n===goal?' selected':'')+'>'+n+' pages/day</option>').join('')+'</select></div>';
+  if(status){
+    root.innerHTML=top+toolbar+(status==='complete'
+      ? '<div class="study-card celebrate"><div class="big-emoji">🏆</div><h2>Round '+studyState.round+' complete!</h2><p>You have read every benefit in the Master Book this round. Starting a new round changes the highlight colour so you can see your new progress.</p><button class="btn btn-primary" id="stNewRound">Start round '+(studyState.round+1)+'</button></div>'
+      : '<div class="study-card celebrate"><div class="big-emoji">📖</div><h2>Your Master Book is empty</h2><p>Add and sort some benefits first.</p></div>');
+    const nr=document.getElementById('stNewRound'); if(nr) nr.onclick=async()=>{ studyState.rounds=studyState.rounds||[]; studyState.rounds.push({round:studyState.round,completedAt:Date.now()}); studyState.round++; studyState.cursor=null; await saveStudyState(); renderView(); };
+    wireStudyTools(day); return;
+  }
+  const page=day.pages[day.view], lines=studyLines(), pm=placementMap(), idx=new Map();
+  lines.forEach((l,i)=>{ if(l.placementId) idx.set(l.placementId,i); });
+  const valid=page.ids.filter(id=>idx.has(id)&&pm.has(id));
+  if(!valid.length){ day.view++; await saveDay(day); return renderStudyView(root,actions); }
+  const nums=valid.map(id=>idx.get(id)), slice=lines.slice(Math.min.apply(null,nums),Math.max.apply(null,nums)+1);
+  const first=pm.get(valid[0]), nb=nbById(first.notebookId), mp=masterPageNumber(valid[0]);
+  const rc=((studyState.round-1)%5)+1;
+  const head='<div class="study-pagehead"><div><b>Page '+(day.view+1)+' today</b>'+(mp?' · Master Book p.'+mp:'')+'<div class="hint">'+escapeHtml(nb?notebookBreadcrumb(nb):'')+'</div></div><div>'+(page.doneAt?'<span class="tag ok">✓ read</span>':'')+(page.jump?'<span class="tag">↪ jumped</span>':'')+'<span class="tag r'+rc+'">Round '+studyState.round+'</span></div></div>';
+  const bar='<div class="study-bar"><button class="btn btn-ghost" id="stBack"'+(day.view<=0?' disabled':'')+'>← Back</button>'+(page.doneAt
+    ? '<button class="btn btn-primary stbig" id="stNext">Next page →</button>'
+    : '<button class="btn btn-primary stbig" id="stMark">✓ Mark page as read</button><button class="btn btn-ghost" id="stSkip">Skip →</button>')+'</div>';
+  root.innerHTML=top+toolbar+head+'<div class="read-doc mb-rtl study-doc" dir="rtl" style="font-size:'+(parseInt(localStorage.getItem('ledger_study_fs')||'20',10))+'px">'+renderBookHtml(slice,true,true)+'</div>'+bar;
+  wireStudyTools(day);
+  const go=async(fn)=>{ await fn(); await saveDay(day); renderView(); };
+  document.getElementById('stBack').onclick=()=>go(()=>{ day.view=Math.max(0,day.view-1); });
+  const nx=document.getElementById('stNext'); if(nx) nx.onclick=()=>go(()=>{ day.view++; });
+  const sk=document.getElementById('stSkip'); if(sk) sk.onclick=()=>go(()=>{ day.view++; });
+  const mk=document.getElementById('stMark'); if(mk) mk.onclick=async()=>{
+    mk.disabled=true;
+    await markPage(day,page,valid);
+    pushUndo('marked a page as read',async()=>{ await unmarkPage(day,page); });
+    if(dayPages(day)>=goal && !day.celebrated){ day.celebrated=true; studyCelebrate=true; }
+    day.view++; await saveDay(day); await saveStudyState(); window.scrollTo(0,0); renderView();
   };
-  const oldBtn=document.getElementById('studyOld');if(oldBtn)oldBtn.onclick=()=>advance('old');
-  const newBtn=document.getElementById('studyNew');if(newBtn)newBtn.onclick=()=>advance('new');
-  const editBtn=document.getElementById('studyEdit');if(editBtn)editBtn.onclick=async()=>{
-    const b=benefitById(item.benefitId);const updated=prompt('Edit this benefit:',b.text);
-    if(updated!==null&&updated.trim()){b.text=updated.trim();await idbPut('benefits',b);renderStudyView(root,actions);}
-  };
-  const deleteBtn=document.getElementById('studyDelete');if(deleteBtn)deleteBtn.onclick=async()=>{
-    if(!confirm('Move this benefit to Trash? It will disappear from all its category placements but can be restored.'))return;
-    const b=benefitById(item.benefitId);if(b){b.trashed=true;await idbPut('benefits',b);}session.index++;localStorage.setItem(STUDY_SESSION_KEY,JSON.stringify(session));renderSidebar();renderStudyView(root,actions);
-  };
-  document.getElementById('studyRestart').onclick=()=>{session.index=0;localStorage.setItem(STUDY_SESSION_KEY,JSON.stringify(session));renderStudyView(root,actions);};
+}
+function wireStudyTools(day){
+  const j=document.getElementById('stJump'); if(j) j.onclick=openJump;
+  const fs=(d)=>{ let v=parseInt(localStorage.getItem('ledger_study_fs')||'20',10); v=Math.max(14,Math.min(36,v+d)); localStorage.setItem('ledger_study_fs',String(v)); const el=document.querySelector('.study-doc'); if(el) el.style.fontSize=v+'px'; };
+  const dn=document.getElementById('stFsDown'); if(dn) dn.onclick=()=>fs(-2);
+  const up=document.getElementById('stFsUp'); if(up) up.onclick=()=>fs(2);
+  const g=document.getElementById('stGoal'); if(g) g.onchange=async()=>{ const v=parseInt(g.value,10); studyState.goal=v; day.goal=v; await saveStudyState(); await saveDay(day); renderView(); };
+}
+function openJump(){
+  computeMasterPages();
+  const sel=document.getElementById('jumpHeading'); sel.innerHTML='';
+  (function walk(pid,depth){ (pid===null?topLevelNotebooks():childrenOf(pid)).forEach(nb=>{ if(nb.excludeFromBook||!subtreeHasContent(nb)) return; const o=document.createElement('option'); o.value=nb.id; o.textContent='— '.repeat(depth)+nb.name; sel.appendChild(o); walk(nb.id,depth+1); }); })(null,0);
+  document.getElementById('jumpInfo').textContent='The Master Book has '+mbPages.length+' pages.';
+  openModal('modalJump');
+}
+async function jumpToIndex(start){
+  const lines=studyLines();
+  while(start<lines.length && !(lines[start].kind==='para'&&lines[start].placementId)) start++;
+  if(start>=lines.length){ alert('Nothing to read there.'); return; }
+  const day=getToday(); pushPage(day,lines,start,true);
+  await saveDay(day); await saveStudyState(); closeModal('modalJump'); renderView();
+}
+document.getElementById('jumpPageBtn').addEventListener('click',()=>{
+  const n=parseInt(document.getElementById('jumpPageNo').value,10); computeMasterPages();
+  if(!n||n<1||n>mbPages.length){ alert('Enter a page between 1 and '+mbPages.length+'.'); return; }
+  for(let p=n-1;p<mbPages.length;p++){ const f=mbPages[p].find(l=>l.kind==='para'); if(f){ jumpToIndex(mbAllLines.indexOf(f)); return; } }
+});
+document.getElementById('jumpHeadBtn').addEventListener('click',()=>{
+  const id=document.getElementById('jumpHeading').value; if(!id) return; const lines=studyLines();
+  const i=lines.findIndex(l=>l.kind==='para'&&l.notebookId&&isUnder(l.notebookId,id)); if(i<0){ alert('No benefits under that heading yet.'); return; } jumpToIndex(i);
+});
+document.getElementById('jumpFirstUnread').addEventListener('click',()=>{
+  const lines=studyLines(), pm=placementMap(); const i=lines.findIndex(l=>l.kind==='para'&&l.placementId&&!isReadThisRound(pm.get(l.placementId)));
+  if(i<0){ alert('Everything is read in this round.'); return; } jumpToIndex(i);
+});
+document.getElementById('jumpBookStart').addEventListener('click',()=>jumpToIndex(0));
+
+/* ===================== Library numbers: ONE definition used everywhere ===================== */
+function libraryStats(){
+  const hasKids=new Set(notebooks.map(n=>n.parentId).filter(Boolean));
+  const leaf=new Set(), sortedLeaf=new Set();
+  for(const nb of notebooks){
+    if(nb.excludeFromBook||nb.isFlashcardArchive||hasKids.has(nb.id)) continue;
+    leaf.add(nb.id);
+    if(nb.name!==OTHER_NAME && nb.name!==NEEDS_SORTING_NAME) sortedLeaf.add(nb.id);
+  }
+  const active=benefits.filter(b=>!b.trashed&&!b.isFlashcard);
+  let inBook=0,sorted=0; const unsortedIds=[];
+  for(const b of active){
+    let ib=false,so=false;
+    for(const p of (benefitPlacementsIndex.get(b.id)||[])){ if(leaf.has(p.notebookId)){ ib=true; if(sortedLeaf.has(p.notebookId)){ so=true; break; } } }
+    if(ib) inBook++; if(so) sorted++; else unsortedIds.push(b.id);
+  }
+  const live=new Set(benefits.filter(b=>!b.trashed).map(b=>b.id));
+  return {total:active.length,inBook,sorted,needsSorting:unsortedIds.length,unsortedIds,
+    flashcards:benefits.filter(b=>!b.trashed&&b.isFlashcard).length,
+    filing:placements.filter(p=>live.has(p.benefitId)).length,
+    stack:benefits.filter(b=>!b.trashed&&b.flashStack).length,
+    categories:notebooks.filter(n=>!n.isFlashcardArchive).length};
+}
+function uniqueInSubtree(nb){
+  const s=new Set();
+  (function walk(n){ (notebookPlacementsIndex.get(n.id)||[]).forEach(p=>{ const b=benefitsIndex.get(p.benefitId); if(b&&!b.trashed) s.add(b.id); }); childrenOf(n.id).forEach(walk); })(nb);
+  return s.size;
+}
+
+/* ===================== Flashcard stack ===================== */
+async function toggleStack(b){
+  b.flashStack=!b.flashStack; if(b.flashStack) b.flashStackAt=Date.now();
+  await idbPut('benefits',b);
+  showToast(b.flashStack?'🃏 Added to flashcard stack':'Removed from flashcard stack');
+}
+function stackExportText(items){
+  return 'Turn each benefit below into clear flashcards (one or more per benefit). Use exactly this format, one card per block:\nQ: question\nA: answer\n\nBenefits:\n\n'+items.map((b,i)=>(i+1)+'. '+b.text).join('\n\n');
+}
+function renderStackView(root,actions){
+  document.getElementById('ctxTitle').textContent='Flashcard Stack';
+  const items=benefits.filter(b=>!b.trashed&&b.flashStack).sort((a,b)=>(b.flashStackAt||0)-(a.flashStackAt||0));
+  document.getElementById('ctxSub').textContent=items.length+' benefit(s) waiting to become flashcards';
+  if(items.length){
+    const c=document.createElement('button'); c.className='btn btn-primary btn-sm'; c.textContent='📋 Copy all';
+    c.onclick=()=>{ navigator.clipboard.writeText(stackExportText(items)).then(()=>showToast('Copied '+items.length+' benefits')).catch(()=>alert('Copy blocked — use Download.')); };
+    const d=document.createElement('button'); d.className='btn btn-ghost btn-sm'; d.textContent='⬇ Download';
+    d.onclick=()=>{ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob(['\uFEFF'+stackExportText(items)],{type:'text/plain;charset=utf-8'})); a.download='flashcard-stack.txt'; a.click(); };
+    const x=document.createElement('button'); x.className='btn btn-danger btn-sm'; x.textContent='Clear stack';
+    x.onclick=async()=>{ if(!confirm('Remove all '+items.length+' benefits from the stack? The benefits themselves stay.')) return; for(const b of items){ b.flashStack=false; await idbPut('benefits',b); } renderSidebar(); renderView(); };
+    actions.appendChild(c); actions.appendChild(d); actions.appendChild(x);
+  }
+  root.innerHTML='<div class="hint">Tap “🃏 Add to flashcard stack” on any benefit (⋮ menu). When you have a batch, copy them all, turn them into Q:/A: cards, then use Import Flashcards.</div><div id="stackList"></div>';
+  const list=document.getElementById('stackList');
+  if(!items.length){ list.innerHTML='<div class="empty"><div class="big">🃏</div><div>Your stack is empty.</div></div>'; return; }
+  items.slice(0,200).forEach(b=>{
+    const el=document.createElement('div'); el.className='benefit-row';
+    const chips=placementsForBenefit(b.id).map(p=>{ const nb=nbById(p.notebookId); return nb?'<span class="chip" '+viewAttr({type:'notebook',id:nb.id})+' style="background:'+nb.color+'">'+escapeHtml(nb.name)+'</span>':''; }).join('');
+    el.innerHTML='<div>'+escapeHtml(b.text)+'</div><div class="benefit-chips">'+chips+'</div><div class="row-actions"></div>';
+    const a=el.querySelector('.row-actions'); a.appendChild(makeCopyBtn(b.text));
+    const r=document.createElement('button'); r.className='btn btn-ghost btn-sm'; r.textContent='✓ Card made / remove';
+    r.onclick=async()=>{ await toggleStack(b); renderSidebar(); renderView(); };
+    a.appendChild(r); list.appendChild(el);
+  });
+}
+
+/* ===================== Home / Dashboard-shortcut list screens ===================== */
+function renderListView(root,actions){
+  const kind=view.list;
+  const titles={missingRefs:'Benefits without a source',dupes:'Possible duplicates',broken:'Broken placements'};
+  document.getElementById('ctxTitle').textContent=titles[kind]||'List';
+  if(kind==='missingRefs'){
+    const all=benefits.filter(b=>!b.trashed&&!(b.references||[]).length);
+    document.getElementById('ctxSub').textContent=all.length+' benefit(s) have no source reference yet';
+    root.innerHTML='<div class="triage-toolbar"><input type="text" id="lvSearch" placeholder="Search..."></div><div id="lvList"></div><div class="load-more-row" id="lvMore"></div>';
+    const s=document.getElementById('lvSearch');
+    const draw=()=>{ const q=s.value.trim(); const f=q?all.filter(b=>matchesQuery(b.text,q)):all; const l=document.getElementById('lvList'); l.innerHTML='';
+      f.slice(0,allBenefitsLimit).forEach(b=>{ const el=renderBenefitRow(b); el.querySelector('.row-actions').insertAdjacentHTML('afterbegin','<button class="icon-btn" data-action="add-reference" data-benefit="'+b.id+'">📚 + source</button>'); l.appendChild(el); });
+      const m=document.getElementById('lvMore'); m.innerHTML=''; if(f.length>allBenefitsLimit){ const bt=document.createElement('button'); bt.className='btn btn-ghost btn-sm'; bt.textContent='Load more ('+(f.length-allBenefitsLimit)+')'; bt.onclick=()=>{ allBenefitsLimit+=60; draw(); }; m.appendChild(bt); } };
+    s.addEventListener('input',draw); draw();
+  } else if(kind==='dupes'){
+    const g=new Map(); benefits.filter(b=>!b.trashed).forEach(b=>{ const k=normKey(b.text); if(!k) return; if(!g.has(k)) g.set(k,[]); g.get(k).push(b); });
+    const groups=[...g.values()].filter(x=>x.length>1);
+    document.getElementById('ctxSub').textContent=groups.length+' group(s) of identical text';
+    const m=document.createElement('button'); m.className='btn btn-primary btn-sm'; m.textContent='🧹 Merge all duplicates'; m.onclick=mergeDuplicates; if(groups.length) actions.appendChild(m);
+    root.innerHTML=groups.length?'':'<div class="empty"><div class="big">✓</div><div>No duplicates found.</div></div>';
+    groups.slice(0,60).forEach(gr=>{ const el=document.createElement('div'); el.className='benefit-row';
+      el.innerHTML='<div>'+escapeHtml(gr[0].text)+'</div><div class="hint">'+gr.length+' copies — merging keeps one, combines their headings, notes and favourites, and moves the rest to Trash.</div><div class="benefit-chips">'+gr.map(b=>placementsForBenefit(b.id).map(p=>{ const nb=nbById(p.notebookId); return nb?'<span class="chip" '+viewAttr({type:'notebook',id:nb.id})+' style="background:'+nb.color+'">'+escapeHtml(nb.name)+'</span>':''; }).join('')||'<span class="hint">not filed</span>').join(' | ')+'</div>'; root.appendChild(el); });
+  } else if(kind==='broken'){
+    const bad=placements.filter(p=>!benefits.some(b=>b.id===p.benefitId)||!notebooks.some(n=>n.id===p.notebookId));
+    document.getElementById('ctxSub').textContent=bad.length+' placement(s) point to something that no longer exists';
+    if(bad.length){ const m=document.createElement('button'); m.className='btn btn-danger btn-sm'; m.textContent='Remove all broken placements'; m.onclick=async()=>{ if(!confirm('Remove '+bad.length+' broken placement(s)? Nothing visible is lost.')) return; for(const p of bad){ await idbDelete('placements',p.id); } placements=placements.filter(p=>!bad.includes(p)); renderSidebar(); renderView(); }; actions.appendChild(m); }
+    root.innerHTML=bad.length?bad.slice(0,100).map(p=>'<div class="mini-row"><span class="grow">'+(benefits.some(b=>b.id===p.benefitId)?'':'missing benefit')+' '+(notebooks.some(n=>n.id===p.notebookId)?'':'missing heading')+' · '+p.id+'</span></div>').join(''):'<div class="empty"><div class="big">✓</div><div>All placements are healthy.</div></div>';
+  }
+}
+
+/* ===================== Stats & activity ===================== */
+function classifyChange(e){
+  const b=e.before,a=e.after;
+  if(e.store==='benefits'){
+    if(!b) return 'added'; if(!a) return 'deleted';
+    if(a.trashed&&!b.trashed) return 'deleted'; if(!a.trashed&&b.trashed) return 'restored';
+    if(!b.flashStack&&a.flashStack) return 'cards';
+    if(b.text!==a.text || JSON.stringify([b.notes,b.questions,b.references,b.highlights])!==JSON.stringify([a.notes,a.questions,a.references,a.highlights])) return 'edited';
+    return 'other';
+  }
+  if(e.store==='placements'){ if(!b||!a) return 'sorted'; if(b.notebookId!==a.notebookId) return 'sorted'; return 'other'; }
+  return 'headings';
+}
+const KIND_LABEL={added:'Added',edited:'Edited',deleted:'Deleted',sorted:'Sorted into headings',cards:'Added to flashcard stack',read:'Pages read'};
+const KIND_ICON={read:'📖',added:'➕',edited:'✎',deleted:'🗑',sorted:'🗂',cards:'🃏'};
+async function renderStatsView(root,actions){
+  document.getElementById('ctxTitle').textContent='Stats & Streak';
+  document.getElementById('ctxSub').textContent='Your study and activity';
+  const today=studyDay(Date.now()), tn=dayNum(today), info=computeStreakInfo();
+  const td=studyDays.get(today), goal=(td&&td.goal)||studyState.goal||5, done=td?dayPages(td):0;
+  const log=await idbGetAll('changeLog'); if(view.type!=='stats') return;
+  const agg=new Map();
+  for(const e of log){ const k=classifyChange(e); if(!KIND_ICON[k]) continue; const d=studyDay(e.createdAt); const o=agg.get(d)||{}; o[k]=(o[k]||0)+1; agg.set(d,o); }
+  for(const d of studyDays.values()){ const pg=dayPages(d); if(pg){ const o=agg.get(d.date)||{}; o.read=pg; agg.set(d.date,o); } }
+  const strip=[]; for(let n=tn-6;n<=tn;n++){ const key=numToDay(n), d=studyDays.get(key), pg=d?dayPages(d):0, q=info.qualified.has(n);
+    strip.push('<button class="wk '+(q?'q':pg?'p':'')+(n===tn?' t':'')+'" '+viewAttr({type:'history',filter:{day:key}})+'><small>'+new Date(n*864e5).toLocaleDateString('en-GB',{weekday:'short',timeZone:'UTC'})+'</small><span>'+(q?'🔥':pg?'•':'·')+'</span></button>'); }
+  const heat=[]; for(let n=tn-34;n<=tn;n++){ const key=numToDay(n), d=studyDays.get(key), pg=d?dayPages(d):0, g=(d&&d.goal)||goal; const lv=!pg?0:pg>=g?3:pg>=g/2?2:1;
+    heat.push('<button class="hm l'+lv+'" title="'+dayLabel(key)+': '+pg+' pages" '+viewAttr({type:'history',filter:{day:key}})+'></button>'); }
+  const rp=roundProgress(), rpct=rp.total?Math.round(rp.read/rp.total*100):0;
+  let lifetime=0, daysStudied=0; for(const d of studyDays.values()){ const p=dayPages(d); lifetime+=p; if(p) daysStudied++; }
+  const keys=[...agg.keys()].sort().reverse();
+  const rows=keys.slice(0,statsLimit).map(k=>{ const o=agg.get(k);
+    return '<div class="act-row"><button class="act-day" '+viewAttr({type:'history',filter:{day:k}})+'>'+dayLabel(k)+'</button><div class="act-chips">'+
+      ['read','added','edited','deleted','sorted','cards'].filter(x=>o[x]).map(x=>'<button class="act-chip c-'+x+'" '+viewAttr({type:'history',filter:{day:k,kind:x}})+'>'+KIND_ICON[x]+' '+o[x]+' '+(x==='read'?'page'+(o[x]===1?'':'s'):x==='cards'?'to stack':x)+'</button>').join('')+'</div></div>'; }).join('');
+  root.innerHTML=
+   '<div class="streak-hero"><div class="sh-flame">🔥</div><div class="sh-main"><b>'+info.current+'</b><span>day streak</span></div><div class="sh-side"><div>Best <b>'+info.best+'</b></div><div>Today <b>'+done+'/'+goal+'</b> pages</div></div></div>'+
+   '<div class="wk-strip">'+strip.join('')+'</div>'+
+   '<div class="hint" style="margin:-4px 2px 4px">A day counts when you finish your daily pages. One missed day per week is forgiven. Jumping to another page never affects your streak.</div>'+
+   '<div class="home-panel"><div class="home-panel-head"><h2>Round '+studyState.round+'</h2><span class="hint">'+rp.read+' / '+rp.total+' benefits</span></div><div class="study-progress"><span style="width:'+rpct+'%"></span></div><div class="hint" style="margin-top:8px">'+lifetime+' pages read in total · '+daysStudied+' study day(s)</div></div>'+
+   '<div class="home-panel"><div class="home-panel-head"><h2>Last 5 weeks</h2></div><div class="heat">'+heat.join('')+'</div></div>'+
+   '<div class="home-panel"><div class="home-panel-head"><h2>Daily activity</h2><span class="hint">tap anything to open the log</span></div>'+(rows||'<div class="empty-state">No activity yet.</div>')+(keys.length>statsLimit?'<div class="load-more-row"><button class="btn btn-ghost btn-sm" id="statsMore">Show more days</button></div>':'')+'</div>'+
+   '<div class="ver-line" style="text-align:center">'+APP_VERSION_TEXT+'</div>';
+  const m=document.getElementById('statsMore'); if(m) m.onclick=()=>{ statsLimit+=10; renderView(); };
+}
+async function renderHistoryView(root,actions){
+  const f=view.filter||{};
+  document.getElementById('ctxTitle').textContent='History';
+  document.getElementById('ctxSub').textContent=f.day?('Activity on '+dayLabel(f.day)+(f.kind?' · '+KIND_LABEL[f.kind]:'')):'Every recorded change';
+  actions.innerHTML='<button class="btn btn-primary btn-sm" id="historySnapshotBtn">＋ Save restore point</button>'+(f.day?'<button class="btn btn-ghost btn-sm" id="historyClear">Show all</button>':'');
+  root.innerHTML='<div class="hint" style="margin-bottom:10px;">Each entry records the exact state before and after a change. Restore reverses that one change (and can itself be reversed). Entries are never deleted automatically.</div><div id="histKinds"></div><div id="readHistory"></div><div id="changeHistoryList" style="display:flex;flex-direction:column;gap:7px;"></div><div id="histMore" class="load-more-row"></div><div id="legacyWrap"></div>';
+  document.getElementById('historySnapshotBtn').onclick=async()=>{ const label=prompt('Name this restore point:','Manual restore point'); if(label===null) return; await snapshotNow(label.trim()||'Manual restore point',true); renderView(); };
+  const clr=document.getElementById('historyClear'); if(clr) clr.onclick=()=>switchView({type:'history'});
+  if(f.day){ document.getElementById('histKinds').innerHTML='<div class="act-chips" style="margin-bottom:10px">'+['read','added','edited','deleted','sorted','cards'].map(x=>'<button class="act-chip c-'+x+(f.kind===x?' on':'')+'" '+viewAttr({type:'history',filter:{day:f.day,kind:x}})+'>'+KIND_ICON[x]+' '+KIND_LABEL[x]+'</button>').join('')+'</div>'; }
+  const changes=(await idbGetAll('changeLog')).sort((a,b)=>b.createdAt-a.createdAt); if(view.type!=='history') return;
+  if(f.day && (!f.kind||f.kind==='read')){
+    const d=studyDays.get(f.day), box=document.getElementById('readHistory'), pm=placementMap();
+    if(d){
+      let h='';
+      if(d.basePages) h+='<div class="mini-row"><span class="grow">📖 ~'+d.basePages+' page(s) / '+(d.benefitsRead||0)+' benefits rebuilt from your earlier reading marks (exact page list was not saved back then).</span></div>';
+      (d.pages||[]).filter(p=>p.doneAt).forEach((p,i)=>{ const pl=pm.get(p.ids[0]); const nb=pl&&nbById(pl.notebookId); const b=pl&&benefitById(pl.benefitId);
+        h+='<div class="mini-row" style="align-items:flex-start"><div class="grow"><div>📖 Page read at '+new Date(p.doneAt).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})+' · '+(p.count||p.ids.length)+' benefits'+(p.jump?' · jumped':'')+'</div><div class="hint" dir="auto">'+escapeHtml(nb?notebookBreadcrumb(nb):'')+'</div><div class="hint" dir="auto">'+escapeHtml(b?(b.text||'').slice(0,90):'')+'</div></div><button class="btn btn-ghost btn-sm" data-unmark="'+p.id+'">Mark unread</button></div>'; });
+      box.innerHTML=h||'<div class="hint">No pages read on this day.</div>';
+      box.querySelectorAll('[data-unmark]').forEach(bt=>bt.onclick=async()=>{ const pg=d.pages.find(x=>x.id===bt.dataset.unmark); if(pg&&confirm('Mark this page as unread again? Its benefits lose their read colour for this page.')){ await unmarkPage(d,pg); renderView(); } });
+    } else box.innerHTML='<div class="hint">No pages read on this day.</div>';
+  }
+  const shown=changes.filter(e=>(!f.day||studyDay(e.createdAt)===f.day)&&(!f.kind||f.kind==='read'?f.kind!=='read':classifyChange(e)===f.kind));
+  const list=document.getElementById('changeHistoryList');
+  if(f.kind!=='read'){
+    if(!shown.length) list.innerHTML='<div class="hint">No matching changes.</div>';
+    for(const entry of shown.slice(0,historyLimit)){
+      const row=document.createElement('div'); row.className='mini-row'; row.style.alignItems='flex-start';
+      const info=document.createElement('div'); info.className='grow';
+      const title=document.createElement('div'); title.textContent=entry.description; title.dir='auto';
+      const meta=document.createElement('div'); meta.className='hint'; meta.dir='ltr'; meta.style.textAlign='left'; meta.textContent=new Date(entry.createdAt).toLocaleString('en-GB',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true})+' · '+entry.store;
+      info.append(title,meta);
+      const btn=document.createElement('button'); btn.className='btn btn-ghost btn-sm'; btn.textContent='Restore';
+      btn.onclick=async()=>{ if(!confirm('Reverse this specific change? A new history entry will be created so this restoration can itself be reversed.')) return; await restoreChange(entry.id); renderView(); };
+      row.append(info,btn); list.appendChild(row);
+    }
+    if(shown.length>historyLimit){ const mb=document.createElement('button'); mb.className='btn btn-ghost btn-sm'; mb.textContent='Show more ('+(shown.length-historyLimit)+' older)'; mb.onclick=()=>{ historyLimit+=150; renderView(); }; document.getElementById('histMore').appendChild(mb); }
+  }
+  if(!f.day){
+    const metas=(await idbGetAll('snapshots')).sort((a,b)=>b.createdAt-a.createdAt);
+    const wrap=document.getElementById('legacyWrap'); wrap.innerHTML='<h3 style="margin:24px 0 10px;">Restore points (whole library)</h3><div id="legacyHistoryList" style="display:flex;flex-direction:column;gap:7px;"></div>';
+    const legacy=document.getElementById('legacyHistoryList');
+    if(!metas.length) legacy.innerHTML='<div class="hint">No restore points.</div>';
+    for(const m of metas){
+      const row=document.createElement('div'); row.className='mini-row';
+      const info=document.createElement('span'); info.className='grow'; info.dir='ltr'; info.textContent=(m.pinned?'📌 ':'')+m.label+' · '+new Date(m.createdAt).toLocaleString('en-GB',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true});
+      const btn=document.createElement('button'); btn.className='btn btn-ghost btn-sm'; btn.textContent='Restore';
+      btn.onclick=async()=>{ if(confirm('Restore this complete saved version? Your current state will first be saved.')) await restoreSnapshot(m.id); };
+      row.append(info,btn); legacy.appendChild(row);
+    }
+  }
 }
 
 /* ===================== MASTER BOOK: every book combined, in pages, with search/edit/reorder/duplicate ===================== */
@@ -2893,7 +3216,7 @@ function renderMasterBookView(root, actions){
       <button class="btn btn-ghost btn-sm" id="mbPrintBtn">🖨 Print / Save as PDF</button>
     </div>
     <details class="collapsible" id="mbTocDet"><summary>Table of Contents<span class="count-badge">${topLevelNotebooks().filter(n=>!n.excludeFromBook).length} book(s)</span></summary><div class="collapsible-body" id="mbToc"></div></details>
-    <div class="hint" style="padding:8px 12px; background:var(--bg-raised); border:1px solid var(--amber); border-radius:6px;">Tap the ⋮ on any line for its options — edit, move/duplicate to another category, add a heading or benefit right here, favourite, or add a note. Everything here is the same underlying data as the individual books, so changes show up everywhere immediately.</div>
+    <div class="hint" style="padding:8px 12px; background:var(--bg-raised); border:1px solid var(--amber); border-radius:6px;">Tap the ⋮ on any line for its options — edit, move/duplicate to another category, add a heading or benefit right here, favourite, or add a note. Everything here is the same underlying data as the individual books, so changes show up everywhere immediately. Highlight colour = the study round a benefit was last read in (green = round 1, blue = round 2, purple = 3…).</div>
     ${pageNavHtml('mbTop')}
     <div class="read-doc mb-rtl" id="mbPageContent" dir="rtl" style="min-height:300px;"></div>
     ${pageNavHtml('mbBot')}
@@ -3173,7 +3496,7 @@ function renderAllBenefitsView(root, actions){
       <label class="chk"><input type="checkbox" id="favOnly"> ⭐ Favourites only</label>
     </div><div id="allList"></div><div class="load-more-row" id="allLoadMore"></div>`;
   const search = document.getElementById('allSearch');
-  const favOnly = document.getElementById('favOnly');
+  const favOnly = document.getElementById('favOnly'); if(view.fav) favOnly.checked=true;
   function draw(){
     const q=search.value.trim();
     let filtered = q ? active.filter(b=>matchesQuery(b.text,q)) : active;
@@ -3240,7 +3563,7 @@ function renderBenefitRow(b){
   const el=document.createElement('div'); el.className='benefit-row';
   if(b.favorite) el.style.cssText += 'border-left:2px solid var(--amber); background:rgba(212,162,76,0.07);';
   const plc = placementsForBenefit(b.id);
-  const chips = plc.map(p=>{ const nb=nbById(p.notebookId); return nb ? `<span class="chip" style="background:${nb.color}">${escapeHtml(nb.name)} #${p.number}</span>` : ''; }).join('');
+  const chips = plc.map(p=>{ const nb=nbById(p.notebookId); return nb ? `<span class="chip chip-link" ${viewAttr({type:'notebook',id:nb.id})} title="${escapeHtml(notebookBreadcrumb(nb))}" style="background:${nb.color}">${escapeHtml(nb.name)} #${p.number}</span>` : ''; }).join('');
   const questionBadge = b.isQuestion ? `<span class="chip" style="background:var(--purple);">❓ Question</span> ` : '';
   el.innerHTML = `<div>${questionBadge}${escapeHtml(b.text)}</div><div class="benefit-chips">${chips || '<span class="hint">not placed anywhere yet</span>'}</div><div data-role="notesq">${notesQuestionsHtml(b)}</div><div class="row-actions"></div>`;
   const actions = el.querySelector('.row-actions');
@@ -3256,7 +3579,9 @@ function renderBenefitRow(b){
   const moveBtn=document.createElement('button'); moveBtn.className='icon-btn'; moveBtn.textContent='🔀 move/dup';
   moveBtn.title='Move or duplicate this benefit to any other category';
   moveBtn.addEventListener('click', ()=>openAddHeadingsModal(b.id));
-  actions.appendChild(favBtn); actions.appendChild(noteBtn); actions.appendChild(qBtn); actions.appendChild(moveBtn); actions.appendChild(trashBtn);
+  const stackBtn=document.createElement('button'); stackBtn.className='icon-btn'; stackBtn.textContent=b.flashStack?'🃏 in stack ✓':'🃏 add card';
+  stackBtn.addEventListener('click', async ()=>{ await toggleStack(b); renderSidebar(); renderView(); });
+  actions.appendChild(favBtn); actions.appendChild(noteBtn); actions.appendChild(qBtn); actions.appendChild(stackBtn); actions.appendChild(moveBtn); actions.appendChild(trashBtn);
   return el;
 }
 
@@ -3276,7 +3601,14 @@ function renderNeedsSortingView(root, actions){
   exportBtn.addEventListener('click', openSortExport);
   actions.appendChild(exportBtn); actions.appendChild(mergeBtn); actions.appendChild(otherBtn);
 
-  root.innerHTML = `<div class="triage-toolbar"><input type="text" id="nsSearch" placeholder="Search everything waiting to be sorted..."></div><div id="nsGroups"></div>`;
+  const _L=libraryStats(); let cU=0,cW=0,cN=0,cO=0;
+  for(const id of _L.unsortedIds){ const ps=placementsForBenefit(id); if(!ps.length){ cU++; continue; } let inNs=false,inO=false; for(const p of ps){ const n=nbById(p.notebookId); if(!n) continue; if(n.name===NEEDS_SORTING_NAME) inNs=true; else if(n.name===OTHER_NAME) inO=true; } if(inNs) cN++; else if(inO) cO++; else cW++; }
+  const nsNb=notebooks.find(n=>!n.parentId&&n.name===NEEDS_SORTING_NAME);
+  const otherNbs=notebooks.filter(n=>n.name===OTHER_NAME&&!childrenOf(n.id).length);
+  document.getElementById('ctxSub').textContent=_L.needsSorting+' unique benefit(s) are not yet in a specific heading';
+  root.innerHTML = `<div class="ns-summary"><button class="ns-box" ${viewAttr({type:'triage'})}><b>${cU}</b><span>Not in any heading yet</span></button><button class="ns-box" ${nsNb?viewAttr({type:'notebook',id:nsNb.id}):'disabled'}><b>${cN}</b><span>In “needs sorting”</span></button><button class="ns-box" id="nsWaitBtn"><b>${cW}</b><span>Waiting for a sub-heading ↓</span></button><button class="ns-box" id="nsOtherBtn"><b>${cO}</b><span>Parked in “أخرى” ▾</span></button></div><div id="nsOtherList" hidden>${otherNbs.map(n=>`<button class="mini-row nb-stat" ${viewAttr({type:'notebook',id:n.id})}><span class="grow" dir="auto">${escapeHtml(notebookBreadcrumb(n))}</span><span style="font-family:var(--mono)">${placementsForNotebook(n.id).length}</span></button>`).join('')||'<div class="hint">None.</div>'}</div><div class="triage-toolbar"><input type="text" id="nsSearch" placeholder="Search everything waiting to be sorted..."></div><div id="nsGroups"></div>`;
+  document.getElementById('nsOtherBtn').onclick=()=>{ const l=document.getElementById('nsOtherList'); l.hidden=!l.hidden; };
+  document.getElementById('nsWaitBtn').onclick=()=>document.getElementById('nsGroups').scrollIntoView({behavior:'smooth'});
   const search = document.getElementById('nsSearch');
 
   function draw(){
@@ -3471,47 +3803,58 @@ function renderTrashView(root, actions){
 
 /* ===================== Dashboard ===================== */
 document.getElementById('statsBtn').addEventListener('click', ()=>{
-  const active = benefits.filter(b=>!b.trashed);
-  const grid = document.getElementById('statGrid');
-  const placementCount=placements.filter(p=>{const b=benefits.find(x=>x.id===p.benefitId);return b&&!b.trashed;}).length;
+  const L=libraryStats(), active=benefits.filter(b=>!b.trashed);
   const missingRefs=active.filter(b=>!(b.references||[]).length).length;
-  const uncategorised=active.filter(b=>placementsForBenefit(b.id).length===0&&!b.isFlashcard).length;
-  const exactGroups=new Map();active.forEach(b=>{const k=normKey(b.text);if(k){if(!exactGroups.has(k))exactGroups.set(k,[]);exactGroups.get(k).push(b);}});
-  const duplicateGroups=[...exactGroups.values()].filter(g=>g.length>1).length;
-  const brokenPlacements=placements.filter(p=>!benefits.some(b=>b.id===p.benefitId)||!notebooks.some(n=>n.id===p.notebookId)).length;
-  grid.innerHTML = [
-    ['Unique benefits', active.length],['Category placements', placementCount],
-    ['Headings', notebooks.length],['Pending sorting', pendingForTopLevelTriage().length+allPendingForHeadingsEverywhere().length],
-    ['Missing references', missingRefs],['Uncategorised', uncategorised],
-    ['Possible duplicates', duplicateGroups],['Broken placements', brokenPlacements],
-    ['In trash', benefits.filter(b=>b.trashed).length],
-  ].map(([lbl,num])=>`<div class="stat-box"><div class="num">${num}</div><div class="lbl">${lbl}</div></div>`).join('');
-  let health=document.getElementById('statHealth');
-  if(!health){health=document.createElement('div');health.id='statHealth';health.className='health-list';document.querySelector('#modalStats .modal-body').appendChild(health);}
-  const issues=[['Benefits without references',missingRefs],['Benefits not placed in a category',uncategorised],['Exact duplicate groups to review',duplicateGroups],['Broken category placements',brokenPlacements]];
-  health.innerHTML='<div class="side-label" style="padding-left:0">Library health checks</div>'+issues.map(([label,n])=>`<div class="health-item"><span>${label}</span><strong style="color:${n?'var(--red)':'var(--teal)'}">${n?'Review '+n:'Clear'}</strong></div>`).join('');
-  const statNb = document.getElementById('statNb');
-  function renderStatLevel(parentId, depth){
-    return notebooks.filter(n=>n.parentId===parentId).map(nb=>{
-      const row = `<div class="mini-row" style="margin-left:${depth*14}px;"><span class="nb-dot" style="background:${nb.color}"></span><span class="grow">${escapeHtml(nb.name)}</span><span style="font-family:var(--mono); font-size:12px;">${placementsForNotebook(nb.id).length}</span></div>`;
-      return row + renderStatLevel(nb.id, depth+1).join('');
+  const groups=new Map(); active.forEach(b=>{ const k=normKey(b.text); if(k){ if(!groups.has(k)) groups.set(k,[]); groups.get(k).push(b); } });
+  const dupGroups=[...groups.values()].filter(g=>g.length>1).length;
+  const broken=placements.filter(p=>!benefits.some(b=>b.id===p.benefitId)||!notebooks.some(n=>n.id===p.notebookId)).length;
+  const box=(lbl,num,v,sub)=>'<button class="stat-box" '+viewAttr(v)+'><div class="num">'+Number(num).toLocaleString()+'</div><div class="lbl">'+lbl+'</div>'+(sub?'<div class="sub">'+sub+'</div>':'')+'</button>';
+  document.getElementById('statGrid').innerHTML=[
+    box('Benefits (unique)',L.total,{type:'all'},'every benefit, counted once'),
+    box('In the Master Book',L.inBook,{type:'masterbook'},'unique, in a finished heading'),
+    box('Needs sorting',L.needsSorting,{type:'needsSorting'},'not in a specific heading yet'),
+    box('Headings',L.categories,{type:'masterbook'},'books + sub-headings'),
+    box('Filing records',L.filing,{type:'masterbook'},'a benefit under 2 headings = 2'),
+    box('Flashcard stack',L.stack,{type:'stack'},'waiting to become cards'),
+    box('No source yet',missingRefs,{type:'list',list:'missingRefs'},'tap to add references'),
+    box('Possible duplicates',dupGroups,{type:'list',list:'dupes'},'groups of identical text'),
+    box('Broken placements',broken,{type:'list',list:'broken'},'point to nothing'),
+    box('In trash',benefits.filter(b=>b.trashed).length,{type:'trash'},'recoverable'),
+    box('Imported flashcards',L.flashcards,{type:'triageCards'},'Q:/A: cards')
+  ].join('');
+  let health=document.getElementById('statHealth'); if(health) health.remove();
+  const statNb=document.getElementById('statNb');
+  function lvl(parentId,depth){
+    return notebooks.filter(n=>n.parentId===parentId&&!n.isFlashcardArchive).map(nb=>{
+      const row='<button class="mini-row nb-stat" style="margin-left:'+(depth*14)+'px;" '+viewAttr({type:'notebook',id:nb.id})+'><span class="nb-dot" style="background:'+nb.color+'"></span><span class="grow">'+escapeHtml(nb.name)+'</span><span style="font-family:var(--mono);font-size:12px;">'+uniqueInSubtree(nb)+'</span></button>';
+      return row+lvl(nb.id,depth+1).join('');
     });
   }
-  statNb.innerHTML = renderStatLevel(null,0).join('') || '<div class="hint">None yet.</div>';
+  statNb.innerHTML=lvl(null,0).join('')||'<div class="hint">None yet.</div>';
+  document.querySelector('#modalStats .side-label').textContent='Headings — unique benefits inside each (including sub-headings)';
   openModal('modalStats');
 });
 
 /* ===================== Backup Import/Export ===================== */
 document.getElementById('dataBtn').addEventListener('click', ()=>openModal('modalData'));
-document.getElementById('exportAllBtn').addEventListener('click', async ()=>{
+async function exportBackup(){
   try{
     await snapshotNow('Before full export',true,true);
-    const changeLog=await idbGetAll('changeLog');
-    const backup={format:'ledger-backup',version:2,exportedAt:new Date().toISOString(),databaseName:DB_NAME,benefits,notebooks,placements,changeLog};
-    const blob = new Blob(["\uFEFF"+JSON.stringify(backup)],{type:'application/json;charset=utf-8'});
-    const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='ledger-complete-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);
-  }catch(err){alert('Backup could not be completed: '+(err.message||err));}
-});
+    const [changeLog,studyLog]=await Promise.all([idbGetAll('changeLog'),idbGetAll('studyLog')]);
+    const backup={format:'ledger-backup',version:3,exportedAt:new Date().toISOString(),databaseName:DB_NAME,benefits,notebooks,placements,changeLog,studyLog};
+    const text=JSON.stringify(backup), d=new Date(), pad=n=>String(n).padStart(2,'0');
+    const name='ledger-backup-'+d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+'-'+pad(d.getHours())+pad(d.getMinutes())+'.json';
+    let shared=false;
+    try{
+      const file=new File([text],name,{type:'application/json'});
+      if(navigator.canShare && navigator.canShare({files:[file]})){ await navigator.share({files:[file],title:'Ledger backup'}); shared=true; }
+    }catch(err){ if(err&&err.name==='AbortError') return false; }
+    if(!shared){ const url=URL.createObjectURL(new Blob(["\uFEFF"+text],{type:'application/json;charset=utf-8'})); const a=document.createElement('a'); a.href=url; a.download=name; a.click(); setTimeout(()=>URL.revokeObjectURL(url),1500); }
+    studyState.lastBackupAt=Date.now(); await saveStudyState(); showToast('✓ Backup saved');
+    return true;
+  }catch(err){ alert('Backup could not be completed: '+(err.message||err)); return false; }
+}
+document.getElementById('exportAllBtn').addEventListener('click', exportBackup);
 document.getElementById('importBtn').addEventListener('click', ()=>document.getElementById('importFile').click());
 document.getElementById('importFile').addEventListener('change',(e)=>{
   const file=e.target.files[0]; if(!file) return;
@@ -3530,6 +3873,7 @@ document.getElementById('importFile').addEventListener('change',(e)=>{
         for(const pl of data.placements){if(!placements.some(x=>x.id===pl.id)){placements.push(pl);await idbPut('placements',pl);}}
       }catch(err){benefits=before.benefits;notebooks=before.notebooks;placements=before.placements;await idbReplaceAll('benefits',benefits);await idbReplaceAll('notebooks',notebooks);await idbReplaceAll('placements',placements);throw err;}
       for(const c of (data.changeLog||[])){ if(!(await idbGet('changeLog',c.id))) await idbPutRaw('changeLog',c); }
+      for(const r of (data.studyLog||[])){ if(r.id==='state'||!r.date) continue; if(!studyDays.has(r.date)){ await idbPutRaw('studyLog',r); studyDays.set(r.date,r); } }
       rebuildIndexes();await snapshotNow('After backup merge',true);renderSidebar();renderView();
       alert(`Backup merge complete. Added ${counts.benefits} benefits, ${counts.notebooks} headings and ${counts.placements} placements. Existing records were preserved.`);
     }catch(err){alert("Couldn't import this backup safely: "+(err.message||err));}
@@ -3549,6 +3893,7 @@ document.getElementById('fullResetBtn').addEventListener('click', async ()=>{
     notebooks.push(nb); await idbPut('notebooks',nb);
   }
   undoStack=[];
+  await idbReplaceAll('studyLog',[]); studyDays=new Map(); studyState={id:'state',round:1,cursor:null,goal:5,migrated:true,lastBackupAt:null,rounds:[]}; await saveStudyState();
   closeModal('modalData');
   switchView({type:'import'});
   alert("Everything has been reset.");
@@ -3625,6 +3970,7 @@ function editBenefitInline(benefitId, pEl){
   const b = benefitById(benefitId);
   if(!b) return;
   const span = pEl.querySelector('[data-role="ptext"]');
+  const orig = span.innerHTML;
   span.outerHTML = `<span data-role="ptext"><textarea style="width:100%; min-height:60px; background:var(--bg-raised); border:1px solid var(--line); color:var(--ink); border-radius:6px; padding:6px; font-size:13.5px;">${escapeHtml(b.text)}</textarea><div style="margin-top:4px;"><button class="btn btn-primary btn-sm" data-role="save-inline">Save</button> <button class="btn btn-ghost btn-sm" data-role="cancel-inline">Cancel</button></div></span>`;
   pEl.querySelector('[data-role="save-inline"]').addEventListener('click', async ()=>{
     b.text = pEl.querySelector('textarea').value;
@@ -3725,6 +4071,8 @@ document.addEventListener('click', async (e)=>{
   }
   const refDel=e.target.closest('[data-action="ref-del"]');
   if(refDel){const b=benefitById(refDel.dataset.benefit),i=+refDel.dataset.idx;if(b&&confirm('Remove this reference?')){b.references.splice(i,1);await idbPut('benefits',b);afterMutation();}return;}
+  const stackBtn = e.target.closest('[data-action="stack-toggle"]');
+  if(stackBtn){ const b=benefitById(stackBtn.dataset.benefit); if(b){ await toggleStack(b); afterMutation(); } return; }
   const addNoteBtn = e.target.closest('[data-action="add-note-benefit"]');
   if(addNoteBtn){
     const b = benefitById(addNoteBtn.dataset.benefit);
@@ -3844,6 +4192,7 @@ document.addEventListener('click', async (e)=>{
     return;
   }
 });
+
 /* ===================== Modal plumbing ===================== */
 function openModal(id){ document.getElementById(id).classList.add('show'); }
 function closeModal(id){ document.getElementById(id).classList.remove('show'); }
@@ -3879,7 +4228,16 @@ window.addEventListener('unhandledrejection', (e)=>showFatalError(e.reason));
 
 function updateTabbar(){
   document.querySelectorAll('#tabbar button').forEach(b=>b.classList.toggle('active', b.dataset.tab===view.type));
+  if(studyState){ const i=computeStreakInfo(); const c=document.getElementById('streakChip'); document.getElementById('streakNum').textContent=i.current; c.classList.toggle('done',i.todayDone); }
+  if(view.type!=='study') releaseWake();
 }
+document.getElementById('streakChip').addEventListener('click',()=>switchView({type:'stats'}));
+document.addEventListener('click',(e)=>{
+  const el=e.target.closest('[data-view]'); if(!el||el.disabled) return;
+  let v; try{ v=JSON.parse(el.getAttribute('data-view')); }catch(x){ return; }
+  document.querySelectorAll('.modal-overlay.show').forEach(m=>m.classList.remove('show'));
+  switchView(v);
+});
 document.querySelectorAll('#tabbar button').forEach(b=>b.addEventListener('click',()=>{
   if(b.dataset.tab==='menu') document.getElementById('sidebar').classList.toggle('open');
   else switchView({type:b.dataset.tab});
